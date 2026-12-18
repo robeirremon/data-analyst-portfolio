@@ -1,0 +1,14 @@
+Customer ID,Customer Name,Signup Date,Region,Total Revenue,Status
+1001,  Mona Adel ,2025-01-05,Cairo,"EGP 1,200.50",Active
+1002,Karim Hassan,06/01/2025,cairo ,"1,250",active
+1003,Salma Nabil,13/01/2025,Cario,"(300)",ACTIVE
+1004,Omar Saad,15 Jan 2025,Alexandria,N/A,Inactive
+1005,Nour Fathy,"Jan 18, 2025",Alexandria ,"1.250,50",Active
+1006,Youssef Amr,2025-01-20,Delta,-,inactive
+1007,Mona Adel,2025-01-05,Cairo,"EGP 1,200.50",Active
+1008,Laila Samir,22/01/2025,delta,"2,100",Active
+1009,Hany Wael,25/01/2025,Upper Egypt,950,Active
+1010,Dina Tarek,not a date,Upper Egypt,"EGP 780",Inactive
+1011,Ali Magdy,28/01/2025,Cairo,null,Active
+1012,Rana Yehia,30 Jan 2025,Cairoo,"1,10O",Active
+1001,  Mona Adel ,2025-01-05,Cairo,"EGP 1,200.50",Active

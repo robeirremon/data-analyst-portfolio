@@ -1,0 +1,1206 @@
+order_id,order_date,region,product,category,sales_rep,units,unit_price,discount_pct,unit_cost
+SO-2025-01311,2025-01-02,Delta,Steel kettle 1.7L,Kitchen,Omar,55,690,0.0,430
+SO-2025-00697,2025-01-03,Alexandria,Hand mixer,Kitchen,Karim,29,760,0.02,480
+SO-2025-00008,2025-01-03,Cairo,Desk fan 16in,Cooling,Karim,71,980,0.0,640
+SO-2025-01082,2025-01-03,Cairo,Oil heater,Heating,Karim,63,2300,0.02,1650
+SO-2025-00121,2025-01-04,Cairo,Hand mixer,Kitchen,Mona,17,760,0.08,480
+SO-2025-00628,2025-01-05,Cairo,Oil heater,Heating,Youssef,42,2300,0.02,1650
+SO-2025-00562,2025-01-05,Delta,Air cooler 25L,Cooling,Mona,14,4200,0.02,3100
+SO-2025-00720,2025-01-05,Upper Egypt,Hand mixer,Kitchen,Nour,64,760,0.02,480
+SO-2025-00725,2025-01-05,Upper Egypt,Steel kettle 1.7L,Kitchen,Nour,75,690,0.0,430
+SO-2025-01419,2025-01-06,Upper Egypt,Blender 1000W,Kitchen,Salma,16,1350,0.05,900
+SO-2025-00525,2025-01-06,Alexandria,Oil heater,Heating,Salma,28,2300,0.0,1650
+SO-2025-01257,2025-01-06,Cairo,Hand mixer,Kitchen,Nour,30,760,0.05,480
+SO-2025-00397,2025-01-06,Cairo,Fan heater,Heating,Omar,53,1100,0.08,720
+SO-2025-00247,2025-01-06,Alexandria,Hand mixer,Kitchen,Salma,36,760,0.05,480
+SO-2025-00874,2025-01-06,Cairo,Fan heater,Heating,Mona,43,1100,0.05,720
+SO-2025-00045,2025-01-07,Upper Egypt,Oil heater,Heating,Youssef,40,2300,0.0,1650
+SO-2025-01203,2025-01-07,Upper Egypt,Desk fan 16in,Cooling,Salma,37,980,0.05,640
+SO-2025-01105,2025-01-08,Delta,Desk fan 16in,Cooling,Youssef,61,980,0.05,640
+SO-2025-00363,2025-01-08,Cairo,Hand mixer,Kitchen,Omar,7,760,0.08,480
+SO-2025-01172,2025-01-08,Alexandria,Desk fan 16in,Cooling,Nour,20,980,0.05,640
+SO-2025-00690,2025-01-09,Cairo,Oil heater,Heating,Mona,54,2300,0.02,1650
+SO-2025-00941,2025-01-09,Upper Egypt,Desk fan 16in,Cooling,Mona,79,980,0.08,640
+SO-2025-00657,2025-01-10,Cairo,Desk fan 16in,Cooling,Mona,20,980,0.0,640
+SO-2025-01110,2025-01-10,Upper Egypt,Stand fan 18in,Cooling,Omar,19,1450,0.05,980
+SO-2025-00733,2025-01-11,Cairo,Hand mixer,Kitchen,Nour,28,760,0.08,480
+SO-2025-00583,2025-01-11,Delta,Fan heater,Heating,Mona,78,1100,0.0,720
+SO-2025-00349,2025-01-11,Delta,Steel kettle 1.7L,Kitchen,Nour,42,690,0.0,430
+SO-2025-00201,2025-01-12,Cairo,Fan heater,Heating,Omar,58,1100,0.02,720
+SO-2025-00262,2025-01-12,Upper Egypt,Steel kettle 1.7L,Kitchen,Youssef,57,690,0.05,430
+SO-2025-00835,2025-01-13,Alexandria,Oil heater,Heating,Karim,21,2300,0.02,1650
+SO-2025-00502,2025-01-13,Cairo,Desk fan 16in,Cooling,Karim,62,980,0.1,640
+SO-2025-01320,2025-01-14,Cairo,Hand mixer,Kitchen,Nour,64,760,0.05,480
+SO-2025-00834,2025-01-15,Alexandria,Blender 1000W,Kitchen,Mona,36,1350,0.05,900
+SO-2025-01390,2025-01-16,Alexandria,Fan heater,Heating,Youssef,79,1100,0.1,720
+SO-2025-00558,2025-01-16,Alexandria,Desk fan 16in,Cooling,Nour,53,980,0.05,640
+SO-2025-00901,2025-01-16,Upper Egypt,Steel kettle 1.7L,Kitchen,Salma,35,690,0.08,430
+SO-2025-00621,2025-01-16,Alexandria,Fan heater,Heating,Omar,38,1100,0.02,720
+SO-2025-00190,2025-01-17,Delta,Desk fan 16in,Cooling,Youssef,53,980,0.0,640
+SO-2025-00900,2025-01-17,Cairo,Steel kettle 1.7L,Kitchen,Youssef,14,690,0.08,430
+SO-2025-00136,2025-01-17,Cairo,Blender 1000W,Kitchen,Youssef,16,1350,0.0,900
+SO-2025-01472,2025-01-17,Cairo,Hand mixer,Kitchen,Youssef,69,760,0.0,480
+SO-2025-00092,2025-01-19,Alexandria,Fan heater,Heating,Salma,62,1100,0.05,720
+SO-2025-00902,2025-01-19,Alexandria,Hand mixer,Kitchen,Karim,22,760,0.0,480
+SO-2025-01371,2025-01-19,Delta,Hand mixer,Kitchen,Omar,61,760,0.0,480
+SO-2025-01300,2025-01-20,Upper Egypt,Oil heater,Heating,Youssef,66,2300,0.0,1650
+SO-2025-00188,2025-01-21,Cairo,Blender 1000W,Kitchen,Mona,16,1350,0.0,900
+SO-2025-00182,2025-01-21,Cairo,Hand mixer,Kitchen,Omar,73,760,0.0,480
+SO-2025-00149,2025-01-21,Cairo,Hand mixer,Kitchen,Mona,5,760,0.05,480
+SO-2025-00973,2025-01-23,Upper Egypt,Stand fan 18in,Cooling,Karim,68,1450,0.02,980
+SO-2025-00126,2025-01-24,Upper Egypt,Oil heater,Heating,Youssef,56,2300,0.05,1650
+SO-2025-00736,2025-01-25,Delta,Stand fan 18in,Cooling,Omar,17,1450,0.02,980
+SO-2025-00358,2025-01-25,Cairo,Fan heater,Heating,Youssef,24,1100,0.02,720
+SO-2025-00470,2025-01-26,Cairo,Hand mixer,Kitchen,Omar,53,760,0.0,480
+SO-2025-00693,2025-01-27,Alexandria,Steel kettle 1.7L,Kitchen,Salma,45,690,0.0,430
+SO-2025-00020,2025-01-28,Alexandria,Fan heater,Heating,Salma,47,1100,0.0,720
+SO-2025-00357,2025-01-28,Alexandria,Fan heater,Heating,Karim,51,1100,0.02,720
+SO-2025-00437,2025-01-28,Alexandria,Oil heater,Heating,Youssef,28,2300,0.02,1650
+SO-2025-00306,2025-02-01,Cairo,Hand mixer,Kitchen,Youssef,7,760,0.08,480
+SO-2025-01280,2025-02-01,Cairo,Hand mixer,Kitchen,Omar,39,760,0.05,480
+SO-2025-00904,2025-02-01,Cairo,Fan heater,Heating,Salma,33,1100,0.1,720
+SO-2025-00958,2025-02-02,Alexandria,Fan heater,Heating,Karim,41,1100,0.0,720
+SO-2025-00389,2025-02-02,Delta,Steel kettle 1.7L,Kitchen,Nour,68,690,0.1,430
+SO-2025-00487,2025-02-02,Delta,Hand mixer,Kitchen,Mona,22,760,0.05,480
+SO-2025-01317,2025-02-02,Delta,Steel kettle 1.7L,Kitchen,Mona,9,690,0.08,430
+SO-2025-00711,2025-02-03,Upper Egypt,Air cooler 25L,Cooling,Salma,48,4200,0.08,3100
+SO-2025-00354,2025-02-03,Cairo,Fan heater,Heating,Omar,52,1100,0.02,720
+SO-2025-00464,2025-02-04,Upper Egypt,Stand fan 18in,Cooling,Nour,33,1450,0.02,980
+SO-2025-00196,2025-02-04,Delta,Desk fan 16in,Cooling,Nour,65,980,0.02,640
+SO-2025-00591,2025-02-04,Cairo,Desk fan 16in,Cooling,Nour,31,980,0.0,640
+SO-2025-00924,2025-02-04,Cairo,Hand mixer,Kitchen,Omar,25,760,0.02,480
+SO-2025-00643,2025-02-04,Cairo,Hand mixer,Kitchen,Nour,57,760,0.08,480
+SO-2025-00955,2025-02-04,Upper Egypt,Hand mixer,Kitchen,Mona,22,760,0.05,480
+SO-2025-01096,2025-02-04,Upper Egypt,Fan heater,Heating,Youssef,57,1100,0.0,720
+SO-2025-00615,2025-02-04,Alexandria,Oil heater,Heating,Nour,14,2300,0.05,1650
+SO-2025-01193,2025-02-05,Cairo,Oil heater,Heating,Karim,79,2300,0.02,1650
+SO-2025-00111,2025-02-05,Delta,Steel kettle 1.7L,Kitchen,Karim,48,690,0.02,430
+SO-2025-01124,2025-02-05,Cairo,Blender 1000W,Kitchen,Nour,70,1350,0.0,900
+SO-2025-00088,2025-02-05,Delta,Fan heater,Heating,Omar,33,1100,0.0,720
+SO-2025-00661,2025-02-06,Cairo,Steel kettle 1.7L,Kitchen,Omar,7,690,0.0,430
+SO-2025-00378,2025-02-06,Cairo,Fan heater,Heating,Nour,30,1100,0.08,720
+SO-2025-01024,2025-02-06,Upper Egypt,Steel kettle 1.7L,Kitchen,Salma,46,690,0.0,430
+SO-2025-00928,2025-02-07,Delta,Fan heater,Heating,Youssef,72,1100,0.0,720
+SO-2025-00011,2025-02-07,Upper Egypt,Blender 1000W,Kitchen,Omar,59,1350,0.02,900
+SO-2025-00107,2025-02-07,Alexandria,Oil heater,Heating,Karim,22,2300,0.0,1650
+SO-2025-01487,2025-02-08,Delta,Air cooler 25L,Cooling,Nour,69,4200,0.08,3100
+SO-2025-01409,2025-02-08,Cairo,Oil heater,Heating,Youssef,77,2300,0.08,1650
+SO-2025-00596,2025-02-09,Delta,Blender 1000W,Kitchen,Salma,10,1350,0.05,900
+SO-2025-00272,2025-02-09,Cairo,Steel kettle 1.7L,Kitchen,Youssef,61,690,0.08,430
+SO-2025-00290,2025-02-09,Upper Egypt,Blender 1000W,Kitchen,Mona,54,1350,0.0,900
+SO-2025-00366,2025-02-10,Alexandria,Blender 1000W,Kitchen,Salma,27,1350,0.08,900
+SO-2025-00056,2025-02-10,Cairo,Oil heater,Heating,Omar,62,2300,0.0,1650
+SO-2025-00599,2025-02-11,Upper Egypt,Desk fan 16in,Cooling,Youssef,17,980,0.0,640
+SO-2025-01198,2025-02-11,Cairo,Steel kettle 1.7L,Kitchen,Mona,18,690,0.0,430
+SO-2025-00451,2025-02-11,Delta,Stand fan 18in,Cooling,Nour,40,1450,0.05,980
+SO-2025-00826,2025-02-12,Upper Egypt,Blender 1000W,Kitchen,Mona,21,1350,0.0,900
+SO-2025-00788,2025-02-13,Upper Egypt,Stand fan 18in,Cooling,Salma,56,1450,0.0,980
+SO-2025-00317,2025-02-13,Cairo,Hand mixer,Kitchen,Karim,36,760,0.0,480
+SO-2025-00833,2025-02-13,Cairo,Oil heater,Heating,Youssef,73,2300,0.0,1650
+SO-2025-00444,2025-02-15,Cairo,Stand fan 18in,Cooling,Nour,71,1450,0.02,980
+SO-2025-01142,2025-02-15,Cairo,Blender 1000W,Kitchen,Salma,22,1350,0.0,900
+SO-2025-00189,2025-02-15,Cairo,Stand fan 18in,Cooling,Salma,78,1450,0.05,980
+SO-2025-00485,2025-02-15,Cairo,Oil heater,Heating,Omar,67,2300,0.0,1650
+SO-2025-01153,2025-02-16,Alexandria,Air cooler 25L,Cooling,Mona,64,4200,0.0,3100
+SO-2025-00224,2025-02-16,Cairo,Hand mixer,Kitchen,Omar,46,760,0.0,480
+SO-2025-00081,2025-02-16,Cairo,Fan heater,Heating,Youssef,77,1100,0.1,720
+SO-2025-00979,2025-02-16,Delta,Blender 1000W,Kitchen,Nour,33,1350,0.08,900
+SO-2025-00431,2025-02-17,Delta,Desk fan 16in,Cooling,Omar,39,980,0.0,640
+SO-2025-01253,2025-02-17,Delta,Hand mixer,Kitchen,Karim,37,760,0.05,480
+SO-2025-00114,2025-02-18,Delta,Hand mixer,Kitchen,Nour,77,760,0.0,480
+SO-2025-01376,2025-02-18,Cairo,Steel kettle 1.7L,Kitchen,Youssef,17,690,0.1,430
+SO-2025-01095,2025-02-18,Cairo,Oil heater,Heating,Mona,21,2300,0.0,1650
+SO-2025-00227,2025-02-20,Delta,Blender 1000W,Kitchen,Nour,20,1350,0.0,900
+SO-2025-00071,2025-02-20,Cairo,Fan heater,Heating,Mona,13,1100,0.05,720
+SO-2025-00565,2025-02-21,Alexandria,Blender 1000W,Kitchen,Youssef,65,1350,0.0,900
+SO-2025-01267,2025-02-22,Cairo,Blender 1000W,Kitchen,Youssef,61,1350,0.0,900
+SO-2025-00344,2025-02-22,Cairo,Hand mixer,Kitchen,Salma,78,760,0.02,480
+SO-2025-00143,2025-02-23,Delta,Hand mixer,Kitchen,Karim,39,760,0.1,480
+SO-2025-01149,2025-02-24,Alexandria,Air cooler 25L,Cooling,Youssef,75,4200,0.05,3100
+SO-2025-00222,2025-02-24,Cairo,Desk fan 16in,Cooling,Mona,25,980,0.1,640
+SO-2025-00997,2025-02-25,Cairo,Fan heater,Heating,Karim,31,1100,0.0,720
+SO-2025-01136,2025-02-26,Upper Egypt,Hand mixer,Kitchen,Salma,6,760,0.1,480
+SO-2025-00374,2025-02-26,Alexandria,Fan heater,Heating,Mona,60,1100,0.08,720
+SO-2025-01083,2025-02-26,Cairo,Hand mixer,Kitchen,Salma,39,760,0.05,480
+SO-2025-00039,2025-02-26,Upper Egypt,Fan heater,Heating,Nour,57,1100,0.02,720
+SO-2025-00666,2025-02-26,Cairo,Steel kettle 1.7L,Kitchen,Salma,29,690,0.08,430
+SO-2025-00455,2025-02-27,Alexandria,Hand mixer,Kitchen,Youssef,16,760,0.05,480
+SO-2025-00620,2025-02-27,Cairo,Air cooler 25L,Cooling,Omar,48,4200,0.08,3100
+SO-2025-01068,2025-02-28,Cairo,Air cooler 25L,Cooling,Nour,17,4200,0.05,3100
+SO-2025-00181,2025-02-28,Cairo,Steel kettle 1.7L,Kitchen,Nour,16,690,0.05,430
+SO-2025-01483,2025-02-28,Cairo,Air cooler 25L,Cooling,Mona,8,4200,0.08,3100
+SO-2025-01345,2025-03-01,Cairo,Fan heater,Heating,Nour,16,1100,0.0,720
+SO-2025-00115,2025-03-02,Upper Egypt,Air cooler 25L,Cooling,Salma,33,4200,0.05,3100
+SO-2025-01078,2025-03-02,Cairo,Oil heater,Heating,Mona,55,2300,0.0,1650
+SO-2025-00352,2025-03-02,Delta,Blender 1000W,Kitchen,Salma,78,1350,0.02,900
+SO-2025-00461,2025-03-02,Cairo,Fan heater,Heating,Nour,24,1100,0.0,720
+SO-2025-00266,2025-03-02,Cairo,Fan heater,Heating,Karim,27,1100,0.08,720
+SO-2025-00850,2025-03-03,Cairo,Blender 1000W,Kitchen,Karim,45,1350,0.0,900
+SO-2025-00629,2025-03-03,Upper Egypt,Blender 1000W,Kitchen,Mona,55,1350,0.0,900
+SO-2025-01218,2025-03-03,Upper Egypt,Fan heater,Heating,Youssef,27,1100,0.0,720
+SO-2025-01476,2025-03-04,Delta,Steel kettle 1.7L,Kitchen,Salma,73,690,0.02,430
+SO-2025-00418,2025-03-04,Cairo,Oil heater,Heating,Nour,25,2300,0.0,1650
+SO-2025-00170,2025-03-05,Cairo,Fan heater,Heating,Mona,78,1100,0.0,720
+SO-2025-01006,2025-03-05,Cairo,Oil heater,Heating,Karim,75,2300,0.1,1650
+SO-2025-00762,2025-03-05,Cairo,Hand mixer,Kitchen,Salma,32,760,0.0,480
+SO-2025-00078,2025-03-05,Alexandria,Steel kettle 1.7L,Kitchen,Karim,69,690,0.0,430
+SO-2025-00454,2025-03-05,Delta,Oil heater,Heating,Nour,45,2300,0.02,1650
+SO-2025-00158,2025-03-05,Delta,Hand mixer,Kitchen,Omar,78,760,0.02,480
+SO-2025-00426,2025-03-05,Cairo,Air cooler 25L,Cooling,Mona,54,4200,0.05,3100
+SO-2025-00299,2025-03-06,Cairo,Hand mixer,Kitchen,Nour,55,760,0.0,480
+SO-2025-00054,2025-03-06,Cairo,Steel kettle 1.7L,Kitchen,Nour,56,690,0.02,430
+SO-2025-01132,2025-03-06,Upper Egypt,Fan heater,Heating,Nour,72,1100,0.05,720
+SO-2025-00702,2025-03-07,Upper Egypt,Hand mixer,Kitchen,Salma,25,760,0.0,480
+SO-2025-01042,2025-03-07,Cairo,Fan heater,Heating,Mona,25,1100,0.08,720
+SO-2025-00254,2025-03-08,Cairo,Fan heater,Heating,Salma,55,1100,0.02,720
+SO-2025-00532,2025-03-08,Delta,Stand fan 18in,Cooling,Youssef,16,1450,0.08,980
+SO-2025-01075,2025-03-08,Alexandria,Oil heater,Heating,Omar,49,2300,0.0,1650
+SO-2025-01180,2025-03-08,Cairo,Fan heater,Heating,Karim,10,1100,0.02,720
+SO-2025-00582,2025-03-08,Cairo,Oil heater,Heating,Youssef,26,2300,0.0,1650
+SO-2025-00726,2025-03-09,Cairo,Oil heater,Heating,Karim,23,2300,0.0,1650
+SO-2025-00203,2025-03-09,Delta,Hand mixer,Kitchen,Youssef,56,760,0.05,480
+SO-2025-01447,2025-03-10,Cairo,Air cooler 25L,Cooling,Karim,36,4200,0.08,3100
+SO-2025-00859,2025-03-10,Cairo,Oil heater,Heating,Omar,33,2300,0.08,1650
+SO-2025-00950,2025-03-10,Cairo,Fan heater,Heating,Mona,8,1100,0.02,720
+SO-2025-01161,2025-03-11,Upper Egypt,Blender 1000W,Kitchen,Youssef,23,1350,0.05,900
+SO-2025-00028,2025-03-12,Cairo,Air cooler 25L,Cooling,Omar,69,4200,0.0,3100
+SO-2025-01213,2025-03-12,Upper Egypt,Air cooler 25L,Cooling,Youssef,59,4200,0.02,3100
+SO-2025-00705,2025-03-12,Cairo,Fan heater,Heating,Omar,35,1100,0.0,720
+SO-2025-00273,2025-03-12,Delta,Hand mixer,Kitchen,Omar,37,760,0.1,480
+SO-2025-01387,2025-03-13,Upper Egypt,Oil heater,Heating,Youssef,25,2300,0.08,1650
+SO-2025-00122,2025-03-13,Alexandria,Blender 1000W,Kitchen,Salma,16,1350,0.08,900
+SO-2025-01127,2025-03-13,Cairo,Hand mixer,Kitchen,Salma,16,760,0.08,480
+SO-2025-01069,2025-03-14,Cairo,Blender 1000W,Kitchen,Youssef,74,1350,0.08,900
+SO-2025-01310,2025-03-14,Cairo,Stand fan 18in,Cooling,Omar,59,1450,0.05,980
+SO-2025-01233,2025-03-14,Alexandria,Steel kettle 1.7L,Kitchen,Omar,18,690,0.02,430
+SO-2025-00709,2025-03-14,Alexandria,Oil heater,Heating,Youssef,26,2300,0.05,1650
+SO-2025-00208,2025-03-15,Alexandria,Fan heater,Heating,Youssef,23,1100,0.02,720
+SO-2025-01177,2025-03-15,Alexandria,Desk fan 16in,Cooling,Karim,42,980,0.0,640
+SO-2025-00498,2025-03-15,Cairo,Blender 1000W,Kitchen,Mona,50,1350,0.05,900
+SO-2025-00567,2025-03-16,Delta,Fan heater,Heating,Youssef,70,1100,0.0,720
+SO-2025-00865,2025-03-16,Alexandria,Hand mixer,Kitchen,Karim,77,760,0.05,480
+SO-2025-00799,2025-03-16,Delta,Fan heater,Heating,Mona,55,1100,0.0,720
+SO-2025-00018,2025-03-16,Cairo,Desk fan 16in,Cooling,Omar,23,980,0.08,640
+SO-2025-00570,2025-03-17,Cairo,Blender 1000W,Kitchen,Mona,74,1350,0.0,900
+SO-2025-00523,2025-03-17,Cairo,Oil heater,Heating,Youssef,37,2300,0.05,1650
+SO-2025-00600,2025-03-18,Cairo,Blender 1000W,Kitchen,Salma,67,1350,0.08,900
+SO-2025-00812,2025-03-18,Cairo,Hand mixer,Kitchen,Karim,11,760,0.05,480
+SO-2025-00123,2025-03-18,Delta,Fan heater,Heating,Youssef,20,1100,0.0,720
+SO-2025-00256,2025-03-19,Upper Egypt,Hand mixer,Kitchen,Salma,64,760,0.0,480
+SO-2025-01295,2025-03-19,Upper Egypt,Fan heater,Heating,Mona,22,1100,0.08,720
+SO-2025-00870,2025-03-19,Cairo,Air cooler 25L,Cooling,Karim,52,4200,0.05,3100
+SO-2025-00914,2025-03-19,Cairo,Hand mixer,Kitchen,Karim,9,760,0.02,480
+SO-2025-00264,2025-03-20,Alexandria,Hand mixer,Kitchen,Youssef,64,760,0.02,480
+SO-2025-00994,2025-03-20,Cairo,Oil heater,Heating,Salma,17,2300,0.1,1650
+SO-2025-00197,2025-03-20,Cairo,Stand fan 18in,Cooling,Youssef,28,1450,0.08,980
+SO-2025-00984,2025-03-20,Cairo,Steel kettle 1.7L,Kitchen,Nour,79,690,0.0,430
+SO-2025-00694,2025-03-20,Upper Egypt,Hand mixer,Kitchen,Karim,25,760,0.0,480
+SO-2025-01239,2025-03-22,Cairo,Oil heater,Heating,Nour,73,2300,0.0,1650
+SO-2025-00740,2025-03-22,Cairo,Blender 1000W,Kitchen,Nour,65,1350,0.02,900
+SO-2025-01157,2025-03-22,Upper Egypt,Fan heater,Heating,Mona,60,1100,0.08,720
+SO-2025-01041,2025-03-22,Cairo,Steel kettle 1.7L,Kitchen,Youssef,6,690,0.0,430
+SO-2025-00774,2025-03-23,Cairo,Stand fan 18in,Cooling,Nour,37,1450,0.05,980
+SO-2025-00048,2025-03-24,Cairo,Oil heater,Heating,Youssef,61,2300,0.05,1650
+SO-2025-00229,2025-03-24,Alexandria,Steel kettle 1.7L,Kitchen,Nour,47,690,0.08,430
+SO-2025-01148,2025-03-24,Cairo,Desk fan 16in,Cooling,Youssef,68,980,0.08,640
+SO-2025-01137,2025-03-24,Upper Egypt,Oil heater,Heating,Omar,45,2300,0.02,1650
+SO-2025-00314,2025-03-24,Cairo,Stand fan 18in,Cooling,Salma,27,1450,0.05,980
+SO-2025-00153,2025-03-24,Alexandria,Blender 1000W,Kitchen,Nour,68,1350,0.0,900
+SO-2025-00017,2025-03-24,Upper Egypt,Oil heater,Heating,Youssef,41,2300,0.05,1650
+SO-2025-01494,2025-03-24,Delta,Oil heater,Heating,Salma,25,2300,0.05,1650
+SO-2025-00732,2025-03-25,Cairo,Stand fan 18in,Cooling,Youssef,61,1450,0.05,980
+SO-2025-00917,2025-03-25,Alexandria,Oil heater,Heating,Karim,51,2300,0.08,1650
+SO-2025-00876,2025-03-25,Upper Egypt,Air cooler 25L,Cooling,Karim,15,4200,0.0,3100
+SO-2025-00159,2025-03-25,Cairo,Air cooler 25L,Cooling,Nour,62,4200,0.08,3100
+SO-2025-01025,2025-03-26,Cairo,Oil heater,Heating,Salma,45,2300,0.08,1650
+SO-2025-00173,2025-03-26,Delta,Oil heater,Heating,Salma,32,2300,0.08,1650
+SO-2025-01211,2025-03-28,Delta,Steel kettle 1.7L,Kitchen,Mona,38,690,0.1,430
+SO-2025-00042,2025-03-28,Alexandria,Blender 1000W,Kitchen,Mona,23,1350,0.0,900
+SO-2025-00168,2025-03-28,Upper Egypt,Hand mixer,Kitchen,Omar,27,760,0.0,480
+SO-2025-01331,2025-03-28,Cairo,Steel kettle 1.7L,Kitchen,Salma,52,690,0.0,430
+SO-2025-00417,2025-03-28,Alexandria,Oil heater,Heating,Karim,71,2300,0.02,1650
+SO-2025-01293,2025-03-28,Cairo,Steel kettle 1.7L,Kitchen,Nour,62,690,0.02,430
+SO-2025-00495,2025-03-28,Alexandria,Stand fan 18in,Cooling,Omar,70,1450,0.0,980
+SO-2025-01144,2025-03-28,Alexandria,Hand mixer,Kitchen,Karim,64,760,0.08,480
+SO-2025-01187,2025-03-28,Cairo,Stand fan 18in,Cooling,Omar,11,1450,0.05,980
+SO-2025-00800,2025-04-01,Alexandria,Hand mixer,Kitchen,Omar,32,760,0.05,480
+SO-2025-00942,2025-04-01,Cairo,Steel kettle 1.7L,Kitchen,Youssef,34,690,0.05,430
+SO-2025-00761,2025-04-01,Delta,Stand fan 18in,Cooling,Youssef,17,1450,0.0,980
+SO-2025-00699,2025-04-01,Cairo,Hand mixer,Kitchen,Nour,35,760,0.08,480
+SO-2025-01101,2025-04-01,Delta,Air cooler 25L,Cooling,Nour,13,4200,0.0,3100
+SO-2025-00091,2025-04-02,Cairo,Blender 1000W,Kitchen,Nour,44,1350,0.05,900
+SO-2025-00369,2025-04-02,Cairo,Oil heater,Heating,Mona,13,2300,0.02,1650
+SO-2025-01131,2025-04-02,Alexandria,Fan heater,Heating,Youssef,53,1100,0.02,720
+SO-2025-01459,2025-04-02,Cairo,Fan heater,Heating,Omar,73,1100,0.0,720
+SO-2025-00838,2025-04-02,Cairo,Oil heater,Heating,Omar,77,2300,0.0,1650
+SO-2025-00215,2025-04-02,Cairo,Blender 1000W,Kitchen,Karim,76,1350,0.0,900
+SO-2025-00002,2025-04-02,Delta,Air cooler 25L,Cooling,Mona,73,4200,0.08,3100
+SO-2025-01000,2025-04-03,Alexandria,Steel kettle 1.7L,Kitchen,Salma,18,690,0.02,430
+SO-2025-00649,2025-04-03,Cairo,Blender 1000W,Kitchen,Salma,27,1350,0.05,900
+SO-2025-00113,2025-04-03,Cairo,Fan heater,Heating,Karim,30,1100,0.0,720
+SO-2025-01366,2025-04-03,Alexandria,Hand mixer,Kitchen,Nour,74,760,0.05,480
+SO-2025-01040,2025-04-05,Cairo,Air cooler 25L,Cooling,Youssef,22,4200,0.0,3100
+SO-2025-00671,2025-04-05,Cairo,Fan heater,Heating,Karim,74,1100,0.08,720
+SO-2025-00585,2025-04-05,Cairo,Desk fan 16in,Cooling,Omar,29,980,0.0,640
+SO-2025-00443,2025-04-05,Cairo,Steel kettle 1.7L,Kitchen,Mona,77,690,0.02,430
+SO-2025-00185,2025-04-06,Delta,Fan heater,Heating,Karim,49,1100,0.1,720
+SO-2025-01334,2025-04-06,Upper Egypt,Oil heater,Heating,Mona,66,2300,0.0,1650
+SO-2025-00775,2025-04-06,Cairo,Fan heater,Heating,Salma,28,1100,0.08,720
+SO-2025-01400,2025-04-06,Delta,Steel kettle 1.7L,Kitchen,Omar,10,690,0.05,430
+SO-2025-01163,2025-04-06,Alexandria,Stand fan 18in,Cooling,Mona,42,1450,0.02,980
+SO-2025-00134,2025-04-07,Delta,Air cooler 25L,Cooling,Karim,61,4200,0.0,3100
+SO-2025-00199,2025-04-07,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,57,690,0.08,430
+SO-2025-00815,2025-04-08,Alexandria,Air cooler 25L,Cooling,Youssef,52,4200,0.02,3100
+SO-2025-00096,2025-04-08,Alexandria,Fan heater,Heating,Karim,43,1100,0.08,720
+SO-2025-01162,2025-04-09,Cairo,Blender 1000W,Kitchen,Karim,53,1350,0.0,900
+SO-2025-00205,2025-04-09,Alexandria,Hand mixer,Kitchen,Youssef,41,760,0.0,480
+SO-2025-01122,2025-04-09,Cairo,Oil heater,Heating,Omar,27,2300,0.08,1650
+SO-2025-00949,2025-04-10,Delta,Air cooler 25L,Cooling,Salma,50,4200,0.0,3100
+SO-2025-00574,2025-04-10,Alexandria,Blender 1000W,Kitchen,Karim,58,1350,0.08,900
+SO-2025-00807,2025-04-10,Cairo,Blender 1000W,Kitchen,Salma,48,1350,0.0,900
+SO-2025-01288,2025-04-10,Delta,Stand fan 18in,Cooling,Nour,44,1450,0.05,980
+SO-2025-00687,2025-04-10,Cairo,Blender 1000W,Kitchen,Omar,6,1350,0.0,900
+SO-2025-00544,2025-04-10,Delta,Blender 1000W,Kitchen,Karim,15,1350,0.0,900
+SO-2025-01393,2025-04-11,Cairo,Fan heater,Heating,Omar,59,1100,0.02,720
+SO-2025-00428,2025-04-12,Cairo,Oil heater,Heating,Mona,38,2300,0.0,1650
+SO-2025-00212,2025-04-12,Delta,Blender 1000W,Kitchen,Mona,10,1350,0.1,900
+SO-2025-00527,2025-04-13,Delta,Stand fan 18in,Cooling,Youssef,67,1450,0.1,980
+SO-2025-00318,2025-04-13,Upper Egypt,Fan heater,Heating,Nour,44,1100,0.05,720
+SO-2025-00315,2025-04-13,Alexandria,Oil heater,Heating,Salma,55,2300,0.02,1650
+SO-2025-00568,2025-04-13,Upper Egypt,Blender 1000W,Kitchen,Omar,46,1350,0.1,900
+SO-2025-01183,2025-04-13,Delta,Desk fan 16in,Cooling,Salma,66,980,0.0,640
+SO-2025-01482,2025-04-13,Alexandria,Blender 1000W,Kitchen,Karim,41,1350,0.05,900
+SO-2025-01389,2025-04-13,Delta,Blender 1000W,Kitchen,Youssef,12,1350,0.08,900
+SO-2025-00529,2025-04-15,Cairo,Hand mixer,Kitchen,Omar,69,760,0.02,480
+SO-2025-00960,2025-04-15,Upper Egypt,Steel kettle 1.7L,Kitchen,Salma,48,690,0.0,430
+SO-2025-01323,2025-04-15,Cairo,Blender 1000W,Kitchen,Omar,55,1350,0.02,900
+SO-2025-00746,2025-04-15,Upper Egypt,Desk fan 16in,Cooling,Mona,61,980,0.0,640
+SO-2025-00445,2025-04-15,Upper Egypt,Blender 1000W,Kitchen,Omar,23,1350,0.0,900
+SO-2025-00584,2025-04-15,Upper Egypt,Desk fan 16in,Cooling,Mona,16,980,0.05,640
+SO-2025-01301,2025-04-16,Cairo,Oil heater,Heating,Omar,68,2300,0.0,1650
+SO-2025-00890,2025-04-16,Alexandria,Steel kettle 1.7L,Kitchen,Karim,32,690,0.0,430
+SO-2025-01007,2025-04-17,Alexandria,Oil heater,Heating,Karim,41,2300,0.0,1650
+SO-2025-00777,2025-04-17,Delta,Blender 1000W,Kitchen,Karim,33,1350,0.1,900
+SO-2025-01277,2025-04-17,Cairo,Steel kettle 1.7L,Kitchen,Youssef,6,690,0.08,430
+SO-2025-01352,2025-04-17,Delta,Hand mixer,Kitchen,Karim,74,760,0.02,480
+SO-2025-00336,2025-04-18,Delta,Hand mixer,Kitchen,Salma,48,760,0.08,480
+SO-2025-01087,2025-04-18,Cairo,Steel kettle 1.7L,Kitchen,Mona,12,690,0.0,430
+SO-2025-01302,2025-04-18,Cairo,Steel kettle 1.7L,Kitchen,Nour,28,690,0.1,430
+SO-2025-00214,2025-04-18,Delta,Oil heater,Heating,Youssef,25,2300,0.02,1650
+SO-2025-00372,2025-04-18,Cairo,Fan heater,Heating,Mona,31,1100,0.05,720
+SO-2025-01151,2025-04-19,Upper Egypt,Desk fan 16in,Cooling,Omar,70,980,0.0,640
+SO-2025-00488,2025-04-19,Cairo,Fan heater,Heating,Nour,11,1100,0.08,720
+SO-2025-01126,2025-04-20,Cairo,Oil heater,Heating,Nour,63,2300,0.0,1650
+SO-2025-00281,2025-04-20,Delta,Stand fan 18in,Cooling,Nour,11,1450,0.0,980
+SO-2025-00607,2025-04-21,Cairo,Desk fan 16in,Cooling,Salma,40,980,0.05,640
+SO-2025-00259,2025-04-21,Upper Egypt,Stand fan 18in,Cooling,Karim,7,1450,0.08,980
+SO-2025-00501,2025-04-21,Cairo,Hand mixer,Kitchen,Karim,60,760,0.08,480
+SO-2025-00082,2025-04-21,Upper Egypt,Blender 1000W,Kitchen,Salma,38,1350,0.0,900
+SO-2025-01398,2025-04-21,Alexandria,Steel kettle 1.7L,Kitchen,Omar,12,690,0.02,430
+SO-2025-01026,2025-04-21,Upper Egypt,Fan heater,Heating,Karim,66,1100,0.02,720
+SO-2025-00882,2025-04-21,Delta,Stand fan 18in,Cooling,Nour,25,1450,0.02,980
+SO-2025-00918,2025-04-21,Cairo,Fan heater,Heating,Karim,69,1100,0.02,720
+SO-2025-00856,2025-04-22,Alexandria,Oil heater,Heating,Karim,22,2300,0.08,1650
+SO-2025-00383,2025-04-22,Cairo,Hand mixer,Kitchen,Youssef,42,760,0.0,480
+SO-2025-00364,2025-04-22,Upper Egypt,Steel kettle 1.7L,Kitchen,Mona,65,690,0.0,430
+SO-2025-01281,2025-04-23,Delta,Blender 1000W,Kitchen,Omar,57,1350,0.1,900
+SO-2025-00889,2025-04-23,Cairo,Desk fan 16in,Cooling,Karim,12,980,0.02,640
+SO-2025-00542,2025-04-23,Upper Egypt,Blender 1000W,Kitchen,Omar,16,1350,0.08,900
+SO-2025-01037,2025-04-24,Cairo,Fan heater,Heating,Salma,56,1100,0.0,720
+SO-2025-00255,2025-04-25,Upper Egypt,Hand mixer,Kitchen,Omar,9,760,0.08,480
+SO-2025-00053,2025-04-25,Cairo,Hand mixer,Kitchen,Omar,79,760,0.02,480
+SO-2025-00749,2025-04-25,Alexandria,Blender 1000W,Kitchen,Mona,44,1350,0.0,900
+SO-2025-01057,2025-04-26,Delta,Hand mixer,Kitchen,Nour,71,760,0.02,480
+SO-2025-00474,2025-04-26,Alexandria,Blender 1000W,Kitchen,Nour,38,1350,0.02,900
+SO-2025-01382,2025-04-27,Delta,Air cooler 25L,Cooling,Nour,79,4200,0.1,3100
+SO-2025-00258,2025-04-27,Upper Egypt,Blender 1000W,Kitchen,Karim,43,1350,0.0,900
+SO-2025-00899,2025-04-27,Upper Egypt,Air cooler 25L,Cooling,Youssef,76,4200,0.02,3100
+SO-2025-00944,2025-04-27,Cairo,Hand mixer,Kitchen,Youssef,21,760,0.0,480
+SO-2025-00333,2025-04-27,Cairo,Oil heater,Heating,Nour,38,2300,0.0,1650
+SO-2025-00457,2025-04-27,Alexandria,Steel kettle 1.7L,Kitchen,Karim,9,690,0.0,430
+SO-2025-00729,2025-04-27,Alexandria,Fan heater,Heating,Salma,31,1100,0.05,720
+SO-2025-00981,2025-04-28,Delta,Oil heater,Heating,Salma,52,2300,0.05,1650
+SO-2025-01017,2025-04-28,Upper Egypt,Hand mixer,Kitchen,Karim,35,760,0.0,480
+SO-2025-00476,2025-04-28,Delta,Fan heater,Heating,Mona,29,1100,0.08,720
+SO-2025-01113,2025-05-01,Upper Egypt,Desk fan 16in,Cooling,Nour,48,980,0.1,640
+SO-2025-00382,2025-05-01,Cairo,Desk fan 16in,Cooling,Mona,53,980,0.1,640
+SO-2025-00023,2025-05-02,Cairo,Blender 1000W,Kitchen,Nour,25,1350,0.02,900
+SO-2025-00987,2025-05-02,Alexandria,Stand fan 18in,Cooling,Karim,48,1450,0.08,980
+SO-2025-00710,2025-05-02,Delta,Desk fan 16in,Cooling,Nour,13,980,0.0,640
+SO-2025-00672,2025-05-02,Cairo,Fan heater,Heating,Youssef,35,1100,0.0,720
+SO-2025-00450,2025-05-03,Delta,Blender 1000W,Kitchen,Youssef,60,1350,0.02,900
+SO-2025-00144,2025-05-03,Cairo,Blender 1000W,Kitchen,Omar,46,1350,0.0,900
+SO-2025-00275,2025-05-03,Cairo,Hand mixer,Kitchen,Karim,72,760,0.0,480
+SO-2025-01386,2025-05-04,Alexandria,Steel kettle 1.7L,Kitchen,Nour,67,690,0.05,430
+SO-2025-00747,2025-05-04,Cairo,Desk fan 16in,Cooling,Youssef,44,980,0.08,640
+SO-2025-00910,2025-05-04,Cairo,Stand fan 18in,Cooling,Salma,63,1450,0.05,980
+SO-2025-00938,2025-05-05,Cairo,Blender 1000W,Kitchen,Karim,59,1350,0.02,900
+SO-2025-00339,2025-05-05,Delta,Air cooler 25L,Cooling,Mona,10,4200,0.0,3100
+SO-2025-01050,2025-05-06,Upper Egypt,Hand mixer,Kitchen,Omar,73,760,0.0,480
+SO-2025-01035,2025-05-06,Cairo,Stand fan 18in,Cooling,Karim,61,1450,0.05,980
+SO-2025-00193,2025-05-06,Delta,Stand fan 18in,Cooling,Nour,53,1450,0.02,980
+SO-2025-00284,2025-05-07,Delta,Stand fan 18in,Cooling,Omar,15,1450,0.1,980
+SO-2025-00117,2025-05-07,Alexandria,Air cooler 25L,Cooling,Salma,72,4200,0.0,3100
+SO-2025-00848,2025-05-07,Cairo,Desk fan 16in,Cooling,Mona,28,980,0.0,640
+SO-2025-00561,2025-05-07,Alexandria,Hand mixer,Kitchen,Salma,56,760,0.02,480
+SO-2025-00467,2025-05-08,Delta,Oil heater,Heating,Mona,8,2300,0.0,1650
+SO-2025-01461,2025-05-08,Cairo,Blender 1000W,Kitchen,Salma,30,1350,0.0,900
+SO-2025-01471,2025-05-08,Cairo,Air cooler 25L,Cooling,Omar,6,4200,0.08,3100
+SO-2025-00975,2025-05-08,Cairo,Hand mixer,Kitchen,Omar,39,760,0.02,480
+SO-2025-00370,2025-05-08,Alexandria,Desk fan 16in,Cooling,Salma,61,980,0.05,640
+SO-2025-00297,2025-05-08,Delta,Hand mixer,Kitchen,Mona,65,760,0.02,480
+SO-2025-00499,2025-05-08,Delta,Steel kettle 1.7L,Kitchen,Nour,20,690,0.05,430
+SO-2025-01330,2025-05-08,Cairo,Hand mixer,Kitchen,Karim,56,760,0.05,480
+SO-2025-00413,2025-05-08,Cairo,Hand mixer,Kitchen,Youssef,70,760,0.08,480
+SO-2025-01322,2025-05-08,Delta,Blender 1000W,Kitchen,Youssef,12,1350,0.02,900
+SO-2025-00758,2025-05-08,Delta,Desk fan 16in,Cooling,Mona,26,980,0.1,640
+SO-2025-00388,2025-05-08,Cairo,Blender 1000W,Kitchen,Youssef,66,1350,0.08,900
+SO-2025-01195,2025-05-08,Upper Egypt,Fan heater,Heating,Karim,42,1100,0.0,720
+SO-2025-00837,2025-05-09,Delta,Desk fan 16in,Cooling,Salma,57,980,0.1,640
+SO-2025-00764,2025-05-09,Delta,Air cooler 25L,Cooling,Omar,63,4200,0.02,3100
+SO-2025-01309,2025-05-09,Delta,Desk fan 16in,Cooling,Omar,9,980,0.08,640
+SO-2025-01002,2025-05-09,Upper Egypt,Desk fan 16in,Cooling,Omar,31,980,0.02,640
+SO-2025-00530,2025-05-10,Delta,Steel kettle 1.7L,Kitchen,Nour,20,690,0.05,430
+SO-2025-00509,2025-05-10,Delta,Stand fan 18in,Cooling,Nour,71,1450,0.08,980
+SO-2025-00083,2025-05-10,Cairo,Blender 1000W,Kitchen,Mona,78,1350,0.02,900
+SO-2025-01071,2025-05-10,Cairo,Steel kettle 1.7L,Kitchen,Karim,23,690,0.0,430
+SO-2025-00331,2025-05-10,Cairo,Air cooler 25L,Cooling,Nour,52,4200,0.0,3100
+SO-2025-00688,2025-05-11,Delta,Desk fan 16in,Cooling,Karim,46,980,0.1,640
+SO-2025-00074,2025-05-11,Alexandria,Air cooler 25L,Cooling,Nour,38,4200,0.0,3100
+SO-2025-00128,2025-05-11,Delta,Blender 1000W,Kitchen,Mona,24,1350,0.05,900
+SO-2025-01169,2025-05-11,Cairo,Stand fan 18in,Cooling,Mona,67,1450,0.0,980
+SO-2025-01088,2025-05-11,Upper Egypt,Desk fan 16in,Cooling,Omar,38,980,0.08,640
+SO-2025-00286,2025-05-11,Delta,Hand mixer,Kitchen,Omar,29,760,0.05,480
+SO-2025-01457,2025-05-12,Alexandria,Air cooler 25L,Cooling,Nour,21,4200,0.08,3100
+SO-2025-00505,2025-05-12,Cairo,Desk fan 16in,Cooling,Mona,68,980,0.08,640
+SO-2025-00191,2025-05-12,Cairo,Stand fan 18in,Cooling,Karim,67,1450,0.0,980
+SO-2025-01009,2025-05-12,Delta,Stand fan 18in,Cooling,Omar,35,1450,0.05,980
+SO-2025-00965,2025-05-12,Delta,Stand fan 18in,Cooling,Mona,61,1450,0.02,980
+SO-2025-00932,2025-05-12,Delta,Steel kettle 1.7L,Kitchen,Nour,41,690,0.08,430
+SO-2025-00980,2025-05-12,Cairo,Stand fan 18in,Cooling,Nour,65,1450,0.0,980
+SO-2025-00309,2025-05-12,Cairo,Desk fan 16in,Cooling,Youssef,73,980,0.1,640
+SO-2025-00386,2025-05-12,Upper Egypt,Desk fan 16in,Cooling,Youssef,8,980,0.02,640
+SO-2025-00380,2025-05-12,Cairo,Fan heater,Heating,Salma,67,1100,0.08,720
+SO-2025-00571,2025-05-13,Cairo,Air cooler 25L,Cooling,Nour,30,4200,0.0,3100
+SO-2025-01411,2025-05-13,Alexandria,Fan heater,Heating,Salma,5,1100,0.05,720
+SO-2025-00564,2025-05-13,Upper Egypt,Stand fan 18in,Cooling,Mona,65,1450,0.0,980
+SO-2025-00291,2025-05-14,Cairo,Hand mixer,Kitchen,Mona,12,760,0.0,480
+SO-2025-00401,2025-05-14,Cairo,Stand fan 18in,Cooling,Karim,46,1450,0.0,980
+SO-2025-00886,2025-05-14,Cairo,Stand fan 18in,Cooling,Omar,29,1450,0.08,980
+SO-2025-01008,2025-05-14,Delta,Fan heater,Heating,Karim,38,1100,0.0,720
+SO-2025-00925,2025-05-15,Delta,Stand fan 18in,Cooling,Mona,33,1450,0.0,980
+SO-2025-01329,2025-05-15,Cairo,Desk fan 16in,Cooling,Nour,8,980,0.02,640
+SO-2025-00130,2025-05-15,Cairo,Stand fan 18in,Cooling,Mona,36,1450,0.0,980
+SO-2025-00823,2025-05-15,Alexandria,Desk fan 16in,Cooling,Karim,27,980,0.02,640
+SO-2025-00546,2025-05-15,Delta,Desk fan 16in,Cooling,Youssef,59,980,0.05,640
+SO-2025-01139,2025-05-16,Alexandria,Hand mixer,Kitchen,Salma,79,760,0.05,480
+SO-2025-01003,2025-05-16,Cairo,Air cooler 25L,Cooling,Mona,53,4200,0.0,3100
+SO-2025-00909,2025-05-16,Upper Egypt,Steel kettle 1.7L,Kitchen,Mona,37,690,0.0,430
+SO-2025-01114,2025-05-17,Cairo,Stand fan 18in,Cooling,Karim,46,1450,0.1,980
+SO-2025-01015,2025-05-17,Delta,Desk fan 16in,Cooling,Salma,9,980,0.05,640
+SO-2025-00893,2025-05-17,Delta,Steel kettle 1.7L,Kitchen,Salma,34,690,0.0,430
+SO-2025-01061,2025-05-18,Alexandria,Steel kettle 1.7L,Kitchen,Karim,40,690,0.0,430
+SO-2025-01237,2025-05-18,Alexandria,Hand mixer,Kitchen,Youssef,45,760,0.05,480
+SO-2025-00841,2025-05-18,Upper Egypt,Desk fan 16in,Cooling,Omar,63,980,0.0,640
+SO-2025-01498,2025-05-18,Delta,Desk fan 16in,Cooling,Salma,22,980,0.1,640
+SO-2025-00714,2025-05-18,Upper Egypt,Steel kettle 1.7L,Kitchen,Nour,11,690,0.08,430
+SO-2025-00968,2025-05-19,Alexandria,Stand fan 18in,Cooling,Youssef,73,1450,0.1,980
+SO-2025-00822,2025-05-20,Cairo,Steel kettle 1.7L,Kitchen,Karim,59,690,0.0,430
+SO-2025-01357,2025-05-20,Upper Egypt,Stand fan 18in,Cooling,Omar,16,1450,0.05,980
+SO-2025-00810,2025-05-20,Alexandria,Air cooler 25L,Cooling,Karim,16,4200,0.0,3100
+SO-2025-00791,2025-05-21,Cairo,Hand mixer,Kitchen,Karim,29,760,0.02,480
+SO-2025-00652,2025-05-21,Cairo,Stand fan 18in,Cooling,Youssef,50,1450,0.02,980
+SO-2025-01500,2025-05-21,Delta,Steel kettle 1.7L,Kitchen,Nour,59,690,0.02,430
+SO-2025-00469,2025-05-21,Cairo,Desk fan 16in,Cooling,Mona,18,980,0.08,640
+SO-2025-00345,2025-05-21,Alexandria,Hand mixer,Kitchen,Omar,16,760,0.0,480
+SO-2025-00246,2025-05-21,Upper Egypt,Stand fan 18in,Cooling,Salma,12,1450,0.05,980
+SO-2025-00514,2025-05-22,Upper Egypt,Desk fan 16in,Cooling,Youssef,41,980,0.02,640
+SO-2025-01481,2025-05-22,Delta,Air cooler 25L,Cooling,Youssef,39,4200,0.0,3100
+SO-2025-00434,2025-05-22,Alexandria,Stand fan 18in,Cooling,Mona,58,1450,0.0,980
+SO-2025-00795,2025-05-22,Delta,Air cooler 25L,Cooling,Salma,25,4200,0.0,3100
+SO-2025-00961,2025-05-22,Upper Egypt,Steel kettle 1.7L,Kitchen,Youssef,72,690,0.0,430
+SO-2025-00200,2025-05-23,Alexandria,Air cooler 25L,Cooling,Youssef,70,4200,0.0,3100
+SO-2025-00280,2025-05-23,Alexandria,Steel kettle 1.7L,Kitchen,Karim,23,690,0.05,430
+SO-2025-00903,2025-05-23,Alexandria,Hand mixer,Kitchen,Mona,31,760,0.08,480
+SO-2025-00843,2025-05-23,Cairo,Steel kettle 1.7L,Kitchen,Youssef,47,690,0.1,430
+SO-2025-00948,2025-05-23,Cairo,Desk fan 16in,Cooling,Karim,15,980,0.0,640
+SO-2025-00787,2025-05-23,Alexandria,Hand mixer,Kitchen,Youssef,16,760,0.05,480
+SO-2025-00046,2025-05-24,Delta,Air cooler 25L,Cooling,Mona,16,4200,0.08,3100
+SO-2025-01493,2025-05-24,Delta,Blender 1000W,Kitchen,Youssef,30,1350,0.05,900
+SO-2025-00322,2025-05-25,Cairo,Oil heater,Heating,Nour,10,2300,0.0,1650
+SO-2025-00866,2025-05-26,Alexandria,Steel kettle 1.7L,Kitchen,Mona,14,690,0.1,430
+SO-2025-00776,2025-05-26,Cairo,Hand mixer,Kitchen,Mona,60,760,0.0,480
+SO-2025-00319,2025-05-26,Cairo,Hand mixer,Kitchen,Salma,43,760,0.02,480
+SO-2025-01486,2025-05-26,Cairo,Blender 1000W,Kitchen,Youssef,65,1350,0.0,900
+SO-2025-00933,2025-05-27,Cairo,Air cooler 25L,Cooling,Mona,38,4200,0.0,3100
+SO-2025-01403,2025-05-27,Delta,Hand mixer,Kitchen,Karim,53,760,0.08,480
+SO-2025-00304,2025-05-28,Delta,Hand mixer,Kitchen,Youssef,39,760,0.05,480
+SO-2025-00836,2025-05-28,Alexandria,Hand mixer,Kitchen,Mona,47,760,0.0,480
+SO-2025-00908,2025-05-28,Cairo,Blender 1000W,Kitchen,Omar,5,1350,0.0,900
+SO-2025-01166,2025-05-28,Delta,Hand mixer,Kitchen,Mona,71,760,0.05,480
+SO-2025-00951,2025-05-28,Delta,Desk fan 16in,Cooling,Omar,65,980,0.0,640
+SO-2025-00842,2025-06-01,Alexandria,Air cooler 25L,Cooling,Mona,79,4200,0.1,3100
+SO-2025-00598,2025-06-01,Cairo,Hand mixer,Kitchen,Omar,46,760,0.02,480
+SO-2025-00090,2025-06-01,Cairo,Steel kettle 1.7L,Kitchen,Youssef,22,690,0.05,430
+SO-2025-00715,2025-06-01,Cairo,Steel kettle 1.7L,Kitchen,Karim,79,690,0.05,430
+SO-2025-01473,2025-06-02,Cairo,Steel kettle 1.7L,Kitchen,Salma,62,690,0.05,430
+SO-2025-01070,2025-06-02,Delta,Fan heater,Heating,Mona,42,1100,0.08,720
+SO-2025-00773,2025-06-02,Delta,Desk fan 16in,Cooling,Nour,19,980,0.1,640
+SO-2025-01435,2025-06-02,Delta,Steel kettle 1.7L,Kitchen,Nour,11,690,0.05,430
+SO-2025-00581,2025-06-02,Cairo,Air cooler 25L,Cooling,Karim,72,4200,0.02,3100
+SO-2025-00895,2025-06-02,Alexandria,Blender 1000W,Kitchen,Mona,11,1350,0.05,900
+SO-2025-01207,2025-06-02,Delta,Hand mixer,Kitchen,Karim,10,760,0.08,480
+SO-2025-00875,2025-06-02,Cairo,Blender 1000W,Kitchen,Karim,44,1350,0.08,900
+SO-2025-00719,2025-06-02,Delta,Steel kettle 1.7L,Kitchen,Youssef,42,690,0.0,430
+SO-2025-00549,2025-06-02,Alexandria,Oil heater,Heating,Nour,16,2300,0.08,1650
+SO-2025-01049,2025-06-03,Upper Egypt,Desk fan 16in,Cooling,Youssef,50,980,0.08,640
+SO-2025-01368,2025-06-03,Cairo,Blender 1000W,Kitchen,Mona,61,1350,0.05,900
+SO-2025-00218,2025-06-04,Delta,Hand mixer,Kitchen,Karim,56,760,0.0,480
+SO-2025-00989,2025-06-04,Delta,Blender 1000W,Kitchen,Nour,71,1350,0.08,900
+SO-2025-01279,2025-06-04,Alexandria,Hand mixer,Kitchen,Karim,7,760,0.08,480
+SO-2025-00456,2025-06-05,Alexandria,Desk fan 16in,Cooling,Omar,64,980,0.0,640
+SO-2025-00813,2025-06-05,Alexandria,Steel kettle 1.7L,Kitchen,Salma,39,690,0.0,430
+SO-2025-00206,2025-06-05,Cairo,Steel kettle 1.7L,Kitchen,Mona,29,690,0.0,430
+SO-2025-00099,2025-06-05,Alexandria,Steel kettle 1.7L,Kitchen,Salma,74,690,0.08,430
+SO-2025-00032,2025-06-05,Cairo,Blender 1000W,Kitchen,Youssef,45,1350,0.08,900
+SO-2025-00067,2025-06-05,Cairo,Hand mixer,Kitchen,Salma,30,760,0.08,480
+SO-2025-00448,2025-06-05,Delta,Stand fan 18in,Cooling,Youssef,20,1450,0.0,980
+SO-2025-01080,2025-06-05,Delta,Oil heater,Heating,Omar,60,2300,0.08,1650
+SO-2025-01470,2025-06-06,Cairo,Desk fan 16in,Cooling,Karim,6,980,0.05,640
+SO-2025-00780,2025-06-06,Alexandria,Air cooler 25L,Cooling,Salma,48,4200,0.0,3100
+SO-2025-00367,2025-06-06,Alexandria,Hand mixer,Kitchen,Salma,32,760,0.02,480
+SO-2025-00177,2025-06-06,Cairo,Hand mixer,Kitchen,Salma,14,760,0.0,480
+SO-2025-00477,2025-06-06,Delta,Blender 1000W,Kitchen,Karim,10,1350,0.05,900
+SO-2025-01084,2025-06-06,Alexandria,Desk fan 16in,Cooling,Nour,38,980,0.0,640
+SO-2025-00814,2025-06-06,Delta,Hand mixer,Kitchen,Salma,31,760,0.0,480
+SO-2025-00894,2025-06-06,Cairo,Blender 1000W,Kitchen,Nour,8,1350,0.02,900
+SO-2025-00230,2025-06-06,Upper Egypt,Hand mixer,Kitchen,Karim,75,760,0.0,480
+SO-2025-00164,2025-06-07,Cairo,Air cooler 25L,Cooling,Omar,35,4200,0.0,3100
+SO-2025-01141,2025-06-07,Cairo,Desk fan 16in,Cooling,Karim,60,980,0.02,640
+SO-2025-01264,2025-06-07,Cairo,Hand mixer,Kitchen,Salma,79,760,0.08,480
+SO-2025-00118,2025-06-07,Cairo,Steel kettle 1.7L,Kitchen,Mona,42,690,0.0,430
+SO-2025-00395,2025-06-08,Cairo,Steel kettle 1.7L,Kitchen,Omar,63,690,0.02,430
+SO-2025-00108,2025-06-08,Delta,Oil heater,Heating,Salma,16,2300,0.02,1650
+SO-2025-00289,2025-06-08,Upper Egypt,Stand fan 18in,Cooling,Omar,74,1450,0.02,980
+SO-2025-00472,2025-06-09,Upper Egypt,Desk fan 16in,Cooling,Salma,68,980,0.08,640
+SO-2025-01059,2025-06-09,Cairo,Oil heater,Heating,Mona,67,2300,0.02,1650
+SO-2025-00060,2025-06-09,Delta,Steel kettle 1.7L,Kitchen,Mona,38,690,0.08,430
+SO-2025-00376,2025-06-09,Cairo,Stand fan 18in,Cooling,Youssef,24,1450,0.0,980
+SO-2025-00744,2025-06-09,Alexandria,Fan heater,Heating,Youssef,42,1100,0.05,720
+SO-2025-00106,2025-06-10,Alexandria,Air cooler 25L,Cooling,Youssef,28,4200,0.05,3100
+SO-2025-01053,2025-06-10,Upper Egypt,Stand fan 18in,Cooling,Omar,26,1450,0.0,980
+SO-2025-00916,2025-06-11,Delta,Steel kettle 1.7L,Kitchen,Youssef,16,690,0.02,430
+SO-2025-00288,2025-06-11,Alexandria,Blender 1000W,Kitchen,Mona,52,1350,0.0,900
+SO-2025-00566,2025-06-11,Upper Egypt,Air cooler 25L,Cooling,Mona,39,4200,0.02,3100
+SO-2025-01244,2025-06-12,Alexandria,Air cooler 25L,Cooling,Youssef,64,4200,0.02,3100
+SO-2025-00473,2025-06-12,Upper Egypt,Stand fan 18in,Cooling,Youssef,34,1450,0.02,980
+SO-2025-00868,2025-06-13,Alexandria,Blender 1000W,Kitchen,Nour,12,1350,0.0,900
+SO-2025-01443,2025-06-13,Upper Egypt,Desk fan 16in,Cooling,Omar,43,980,0.1,640
+SO-2025-01381,2025-06-13,Cairo,Blender 1000W,Kitchen,Salma,26,1350,0.05,900
+SO-2025-01258,2025-06-13,Cairo,Hand mixer,Kitchen,Salma,74,760,0.08,480
+SO-2025-00943,2025-06-14,Cairo,Air cooler 25L,Cooling,Karim,11,4200,0.05,3100
+SO-2025-00872,2025-06-14,Cairo,Air cooler 25L,Cooling,Youssef,40,4200,0.05,3100
+SO-2025-00283,2025-06-14,Alexandria,Desk fan 16in,Cooling,Nour,66,980,0.05,640
+SO-2025-00940,2025-06-15,Cairo,Desk fan 16in,Cooling,Salma,70,980,0.0,640
+SO-2025-00946,2025-06-16,Cairo,Blender 1000W,Kitchen,Salma,7,1350,0.08,900
+SO-2025-00416,2025-06-16,Upper Egypt,Oil heater,Heating,Salma,19,2300,0.0,1650
+SO-2025-00276,2025-06-16,Upper Egypt,Air cooler 25L,Cooling,Youssef,62,4200,0.0,3100
+SO-2025-00589,2025-06-16,Cairo,Oil heater,Heating,Omar,13,2300,0.08,1650
+SO-2025-00338,2025-06-16,Delta,Fan heater,Heating,Youssef,23,1100,0.05,720
+SO-2025-00915,2025-06-16,Delta,Steel kettle 1.7L,Kitchen,Youssef,31,690,0.0,430
+SO-2025-00706,2025-06-16,Delta,Stand fan 18in,Cooling,Salma,72,1450,0.0,980
+SO-2025-00441,2025-06-16,Cairo,Stand fan 18in,Cooling,Omar,54,1450,0.0,980
+SO-2025-00398,2025-06-16,Alexandria,Steel kettle 1.7L,Kitchen,Nour,5,690,0.0,430
+SO-2025-01410,2025-06-16,Alexandria,Air cooler 25L,Cooling,Youssef,59,4200,0.0,3100
+SO-2025-00905,2025-06-17,Upper Egypt,Hand mixer,Kitchen,Salma,8,760,0.0,480
+SO-2025-01384,2025-06-17,Delta,Blender 1000W,Kitchen,Mona,70,1350,0.0,900
+SO-2025-00551,2025-06-17,Cairo,Hand mixer,Kitchen,Karim,42,760,0.0,480
+SO-2025-00641,2025-06-17,Cairo,Hand mixer,Kitchen,Nour,69,760,0.0,480
+SO-2025-01077,2025-06-18,Delta,Blender 1000W,Kitchen,Omar,32,1350,0.1,900
+SO-2025-00731,2025-06-18,Upper Egypt,Air cooler 25L,Cooling,Youssef,64,4200,0.05,3100
+SO-2025-00534,2025-06-18,Delta,Steel kettle 1.7L,Kitchen,Karim,79,690,0.0,430
+SO-2025-00595,2025-06-18,Cairo,Hand mixer,Kitchen,Karim,32,760,0.0,480
+SO-2025-01351,2025-06-18,Delta,Desk fan 16in,Cooling,Karim,59,980,0.05,640
+SO-2025-00913,2025-06-19,Alexandria,Steel kettle 1.7L,Kitchen,Karim,18,690,0.08,430
+SO-2025-01377,2025-06-19,Delta,Steel kettle 1.7L,Kitchen,Karim,42,690,0.02,430
+SO-2025-00109,2025-06-19,Cairo,Blender 1000W,Kitchen,Karim,27,1350,0.05,900
+SO-2025-01441,2025-06-19,Cairo,Blender 1000W,Kitchen,Nour,16,1350,0.08,900
+SO-2025-01064,2025-06-20,Delta,Stand fan 18in,Cooling,Youssef,16,1450,0.1,980
+SO-2025-00545,2025-06-20,Delta,Desk fan 16in,Cooling,Youssef,20,980,0.05,640
+SO-2025-00300,2025-06-20,Delta,Desk fan 16in,Cooling,Nour,17,980,0.1,640
+SO-2025-00689,2025-06-20,Delta,Steel kettle 1.7L,Kitchen,Nour,73,690,0.05,430
+SO-2025-00154,2025-06-20,Alexandria,Blender 1000W,Kitchen,Nour,35,1350,0.0,900
+SO-2025-01158,2025-06-20,Delta,Oil heater,Heating,Mona,20,2300,0.0,1650
+SO-2025-01430,2025-06-20,Alexandria,Air cooler 25L,Cooling,Salma,15,4200,0.02,3100
+SO-2025-01475,2025-06-20,Cairo,Blender 1000W,Kitchen,Omar,70,1350,0.1,900
+SO-2025-00616,2025-06-20,Cairo,Desk fan 16in,Cooling,Salma,52,980,0.0,640
+SO-2025-00361,2025-06-20,Cairo,Hand mixer,Kitchen,Youssef,46,760,0.0,480
+SO-2025-00783,2025-06-20,Delta,Hand mixer,Kitchen,Youssef,15,760,0.1,480
+SO-2025-00656,2025-06-20,Upper Egypt,Desk fan 16in,Cooling,Omar,25,980,0.0,640
+SO-2025-00034,2025-06-21,Cairo,Desk fan 16in,Cooling,Mona,17,980,0.1,640
+SO-2025-01156,2025-06-21,Alexandria,Oil heater,Heating,Youssef,38,2300,0.08,1650
+SO-2025-00957,2025-06-21,Cairo,Air cooler 25L,Cooling,Mona,68,4200,0.02,3100
+SO-2025-00482,2025-06-21,Cairo,Desk fan 16in,Cooling,Youssef,50,980,0.0,640
+SO-2025-00359,2025-06-21,Delta,Desk fan 16in,Cooling,Omar,74,980,0.08,640
+SO-2025-00675,2025-06-21,Cairo,Blender 1000W,Kitchen,Omar,67,1350,0.0,900
+SO-2025-00696,2025-06-22,Upper Egypt,Oil heater,Heating,Karim,65,2300,0.0,1650
+SO-2025-00626,2025-06-22,Cairo,Desk fan 16in,Cooling,Salma,74,980,0.08,640
+SO-2025-00847,2025-06-22,Cairo,Blender 1000W,Kitchen,Youssef,22,1350,0.0,900
+SO-2025-00931,2025-06-22,Cairo,Air cooler 25L,Cooling,Youssef,63,4200,0.05,3100
+SO-2025-01490,2025-06-22,Alexandria,Blender 1000W,Kitchen,Karim,24,1350,0.0,900
+SO-2025-01051,2025-06-22,Cairo,Stand fan 18in,Cooling,Mona,23,1450,0.08,980
+SO-2025-00421,2025-06-22,Delta,Stand fan 18in,Cooling,Salma,64,1450,0.05,980
+SO-2025-00003,2025-06-23,Cairo,Air cooler 25L,Cooling,Karim,30,4200,0.02,3100
+SO-2025-01073,2025-06-23,Upper Egypt,Hand mixer,Kitchen,Nour,29,760,0.05,480
+SO-2025-00580,2025-06-24,Alexandria,Hand mixer,Kitchen,Youssef,29,760,0.08,480
+SO-2025-00698,2025-06-24,Cairo,Fan heater,Heating,Salma,21,1100,0.05,720
+SO-2025-00752,2025-06-24,Cairo,Hand mixer,Kitchen,Omar,58,760,0.0,480
+SO-2025-01036,2025-06-24,Cairo,Steel kettle 1.7L,Kitchen,Salma,75,690,0.0,430
+SO-2025-00642,2025-06-24,Alexandria,Stand fan 18in,Cooling,Salma,58,1450,0.08,980
+SO-2025-00172,2025-06-24,Delta,Blender 1000W,Kitchen,Nour,37,1350,0.1,900
+SO-2025-00015,2025-06-24,Cairo,Stand fan 18in,Cooling,Youssef,35,1450,0.05,980
+SO-2025-00939,2025-06-25,Upper Egypt,Air cooler 25L,Cooling,Youssef,7,4200,0.0,3100
+SO-2025-01191,2025-06-25,Cairo,Air cooler 25L,Cooling,Nour,19,4200,0.02,3100
+SO-2025-00883,2025-06-25,Cairo,Air cooler 25L,Cooling,Youssef,30,4200,0.0,3100
+SO-2025-00420,2025-06-25,Cairo,Desk fan 16in,Cooling,Salma,32,980,0.0,640
+SO-2025-00453,2025-06-25,Cairo,Steel kettle 1.7L,Kitchen,Karim,44,690,0.0,430
+SO-2025-01261,2025-06-25,Cairo,Hand mixer,Kitchen,Mona,60,760,0.02,480
+SO-2025-00198,2025-06-26,Cairo,Air cooler 25L,Cooling,Omar,31,4200,0.02,3100
+SO-2025-00964,2025-06-26,Alexandria,Blender 1000W,Kitchen,Youssef,62,1350,0.1,900
+SO-2025-00605,2025-06-26,Cairo,Desk fan 16in,Cooling,Youssef,68,980,0.02,640
+SO-2025-01359,2025-06-26,Cairo,Desk fan 16in,Cooling,Karim,15,980,0.0,640
+SO-2025-01202,2025-06-26,Cairo,Oil heater,Heating,Nour,14,2300,0.02,1650
+SO-2025-01451,2025-06-26,Cairo,Stand fan 18in,Cooling,Mona,14,1450,0.05,980
+SO-2025-00105,2025-06-26,Upper Egypt,Air cooler 25L,Cooling,Omar,23,4200,0.08,3100
+SO-2025-00522,2025-06-26,Cairo,Fan heater,Heating,Nour,24,1100,0.02,720
+SO-2025-01179,2025-06-27,Cairo,Air cooler 25L,Cooling,Salma,66,4200,0.0,3100
+SO-2025-01328,2025-06-27,Cairo,Air cooler 25L,Cooling,Nour,40,4200,0.0,3100
+SO-2025-00219,2025-06-27,Cairo,Hand mixer,Kitchen,Youssef,57,760,0.05,480
+SO-2025-01065,2025-06-27,Upper Egypt,Fan heater,Heating,Omar,30,1100,0.08,720
+SO-2025-01103,2025-06-28,Alexandria,Air cooler 25L,Cooling,Youssef,47,4200,0.05,3100
+SO-2025-01062,2025-07-01,Alexandria,Hand mixer,Kitchen,Omar,44,760,0.05,480
+SO-2025-00517,2025-07-01,Cairo,Stand fan 18in,Cooling,Nour,8,1450,0.02,980
+SO-2025-00100,2025-07-02,Alexandria,Air cooler 25L,Cooling,Nour,16,4200,0.08,3100
+SO-2025-00778,2025-07-02,Cairo,Stand fan 18in,Cooling,Youssef,39,1450,0.0,980
+SO-2025-01297,2025-07-02,Upper Egypt,Air cooler 25L,Cooling,Karim,50,4200,0.0,3100
+SO-2025-01278,2025-07-03,Upper Egypt,Fan heater,Heating,Salma,60,1100,0.0,720
+SO-2025-01067,2025-07-03,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,67,690,0.08,430
+SO-2025-01220,2025-07-03,Delta,Stand fan 18in,Cooling,Salma,18,1450,0.0,980
+SO-2025-00068,2025-07-03,Delta,Hand mixer,Kitchen,Omar,77,760,0.02,480
+SO-2025-01444,2025-07-03,Alexandria,Hand mixer,Kitchen,Nour,30,760,0.08,480
+SO-2025-00618,2025-07-04,Delta,Fan heater,Heating,Youssef,62,1100,0.05,720
+SO-2025-00012,2025-07-04,Cairo,Stand fan 18in,Cooling,Salma,54,1450,0.0,980
+SO-2025-00573,2025-07-04,Cairo,Steel kettle 1.7L,Kitchen,Mona,7,690,0.05,430
+SO-2025-01005,2025-07-04,Delta,Desk fan 16in,Cooling,Mona,55,980,0.0,640
+SO-2025-00391,2025-07-04,Alexandria,Desk fan 16in,Cooling,Mona,32,980,0.05,640
+SO-2025-00204,2025-07-04,Cairo,Desk fan 16in,Cooling,Nour,36,980,0.05,640
+SO-2025-00373,2025-07-04,Alexandria,Air cooler 25L,Cooling,Youssef,25,4200,0.05,3100
+SO-2025-01290,2025-07-05,Cairo,Steel kettle 1.7L,Kitchen,Omar,62,690,0.0,430
+SO-2025-00409,2025-07-05,Alexandria,Hand mixer,Kitchen,Omar,37,760,0.1,480
+SO-2025-00991,2025-07-05,Cairo,Blender 1000W,Kitchen,Karim,42,1350,0.02,900
+SO-2025-01364,2025-07-05,Cairo,Steel kettle 1.7L,Kitchen,Salma,48,690,0.0,430
+SO-2025-00686,2025-07-05,Upper Egypt,Hand mixer,Kitchen,Omar,33,760,0.05,480
+SO-2025-00385,2025-07-06,Alexandria,Steel kettle 1.7L,Kitchen,Karim,31,690,0.0,430
+SO-2025-00802,2025-07-06,Alexandria,Hand mixer,Kitchen,Karim,6,760,0.05,480
+SO-2025-00877,2025-07-06,Delta,Blender 1000W,Kitchen,Omar,77,1350,0.0,900
+SO-2025-00892,2025-07-06,Cairo,Hand mixer,Kitchen,Mona,49,760,0.08,480
+SO-2025-00619,2025-07-06,Cairo,Blender 1000W,Kitchen,Salma,60,1350,0.0,900
+SO-2025-01318,2025-07-06,Alexandria,Stand fan 18in,Cooling,Karim,76,1450,0.1,980
+SO-2025-01046,2025-07-06,Cairo,Air cooler 25L,Cooling,Mona,65,4200,0.05,3100
+SO-2025-01303,2025-07-07,Alexandria,Blender 1000W,Kitchen,Salma,27,1350,0.02,900
+SO-2025-01192,2025-07-07,Cairo,Blender 1000W,Kitchen,Salma,21,1350,0.05,900
+SO-2025-01219,2025-07-07,Cairo,Steel kettle 1.7L,Kitchen,Omar,15,690,0.1,430
+SO-2025-00852,2025-07-07,Cairo,Air cooler 25L,Cooling,Youssef,15,4200,0.0,3100
+SO-2025-00355,2025-07-08,Cairo,Blender 1000W,Kitchen,Karim,33,1350,0.02,900
+SO-2025-00187,2025-07-08,Cairo,Steel kettle 1.7L,Kitchen,Salma,26,690,0.0,430
+SO-2025-01236,2025-07-08,Cairo,Oil heater,Heating,Salma,17,2300,0.0,1650
+SO-2025-00452,2025-07-08,Cairo,Blender 1000W,Kitchen,Nour,25,1350,0.02,900
+SO-2025-01423,2025-07-08,Alexandria,Air cooler 25L,Cooling,Nour,21,4200,0.05,3100
+SO-2025-01397,2025-07-09,Cairo,Hand mixer,Kitchen,Karim,10,760,0.0,480
+SO-2025-00781,2025-07-09,Delta,Blender 1000W,Kitchen,Salma,29,1350,0.08,900
+SO-2025-00055,2025-07-09,Cairo,Desk fan 16in,Cooling,Karim,58,980,0.02,640
+SO-2025-00962,2025-07-10,Cairo,Hand mixer,Kitchen,Nour,63,760,0.08,480
+SO-2025-01182,2025-07-10,Delta,Blender 1000W,Kitchen,Salma,59,1350,0.05,900
+SO-2025-00953,2025-07-10,Upper Egypt,Stand fan 18in,Cooling,Youssef,28,1450,0.0,980
+SO-2025-00952,2025-07-10,Cairo,Hand mixer,Kitchen,Youssef,33,760,0.0,480
+SO-2025-01273,2025-07-10,Cairo,Desk fan 16in,Cooling,Karim,74,980,0.02,640
+SO-2025-00888,2025-07-11,Cairo,Air cooler 25L,Cooling,Karim,15,4200,0.0,3100
+SO-2025-00103,2025-07-11,Cairo,Hand mixer,Kitchen,Karim,13,760,0.0,480
+SO-2025-00267,2025-07-11,Cairo,Steel kettle 1.7L,Kitchen,Nour,57,690,0.0,430
+SO-2025-00268,2025-07-11,Delta,Stand fan 18in,Cooling,Omar,17,1450,0.05,980
+SO-2025-01229,2025-07-12,Cairo,Hand mixer,Kitchen,Mona,41,760,0.02,480
+SO-2025-00243,2025-07-12,Cairo,Steel kettle 1.7L,Kitchen,Youssef,20,690,0.0,430
+SO-2025-00884,2025-07-13,Alexandria,Desk fan 16in,Cooling,Youssef,72,980,0.02,640
+SO-2025-01184,2025-07-13,Upper Egypt,Air cooler 25L,Cooling,Karim,20,4200,0.0,3100
+SO-2025-01028,2025-07-13,Cairo,Steel kettle 1.7L,Kitchen,Nour,26,690,0.0,430
+SO-2025-00632,2025-07-13,Alexandria,Air cooler 25L,Cooling,Mona,15,4200,0.05,3100
+SO-2025-00481,2025-07-14,Delta,Stand fan 18in,Cooling,Karim,71,1450,0.0,980
+SO-2025-00430,2025-07-14,Delta,Blender 1000W,Kitchen,Nour,37,1350,0.0,900
+SO-2025-01111,2025-07-15,Upper Egypt,Desk fan 16in,Cooling,Karim,68,980,0.1,640
+SO-2025-01458,2025-07-16,Delta,Air cooler 25L,Cooling,Youssef,6,4200,0.08,3100
+SO-2025-00849,2025-07-16,Alexandria,Fan heater,Heating,Mona,8,1100,0.05,720
+SO-2025-01474,2025-07-16,Upper Egypt,Air cooler 25L,Cooling,Omar,67,4200,0.02,3100
+SO-2025-01266,2025-07-16,Upper Egypt,Steel kettle 1.7L,Kitchen,Nour,59,690,0.05,430
+SO-2025-01108,2025-07-16,Cairo,Stand fan 18in,Cooling,Youssef,48,1450,0.05,980
+SO-2025-00548,2025-07-16,Upper Egypt,Hand mixer,Kitchen,Omar,66,760,0.08,480
+SO-2025-01349,2025-07-17,Cairo,Blender 1000W,Kitchen,Youssef,55,1350,0.02,900
+SO-2025-00830,2025-07-17,Delta,Hand mixer,Kitchen,Omar,47,760,0.05,480
+SO-2025-00278,2025-07-17,Upper Egypt,Hand mixer,Kitchen,Omar,58,760,0.0,480
+SO-2025-00396,2025-07-17,Upper Egypt,Blender 1000W,Kitchen,Mona,68,1350,0.1,900
+SO-2025-00004,2025-07-17,Delta,Blender 1000W,Kitchen,Youssef,43,1350,0.05,900
+SO-2025-00879,2025-07-17,Alexandria,Hand mixer,Kitchen,Salma,33,760,0.05,480
+SO-2025-01133,2025-07-18,Upper Egypt,Steel kettle 1.7L,Kitchen,Youssef,63,690,0.0,430
+SO-2025-00770,2025-07-18,Delta,Air cooler 25L,Cooling,Mona,17,4200,0.08,3100
+SO-2025-00270,2025-07-18,Cairo,Stand fan 18in,Cooling,Youssef,71,1450,0.02,980
+SO-2025-00526,2025-07-18,Delta,Hand mixer,Kitchen,Nour,56,760,0.05,480
+SO-2025-00937,2025-07-18,Cairo,Blender 1000W,Kitchen,Omar,6,1350,0.0,900
+SO-2025-00623,2025-07-18,Alexandria,Air cooler 25L,Cooling,Salma,14,4200,0.0,3100
+SO-2025-01466,2025-07-18,Alexandria,Hand mixer,Kitchen,Karim,46,760,0.05,480
+SO-2025-01250,2025-07-19,Cairo,Steel kettle 1.7L,Kitchen,Salma,72,690,0.02,430
+SO-2025-00860,2025-07-19,Alexandria,Hand mixer,Kitchen,Mona,44,760,0.1,480
+SO-2025-00202,2025-07-19,Upper Egypt,Hand mixer,Kitchen,Youssef,74,760,0.0,480
+SO-2025-00959,2025-07-19,Upper Egypt,Steel kettle 1.7L,Kitchen,Mona,24,690,0.0,430
+SO-2025-00303,2025-07-19,Cairo,Air cooler 25L,Cooling,Karim,17,4200,0.02,3100
+SO-2025-01404,2025-07-20,Upper Egypt,Desk fan 16in,Cooling,Mona,58,980,0.0,640
+SO-2025-00079,2025-07-20,Alexandria,Steel kettle 1.7L,Kitchen,Omar,41,690,0.08,430
+SO-2025-00864,2025-07-20,Cairo,Hand mixer,Kitchen,Youssef,30,760,0.0,480
+SO-2025-00239,2025-07-21,Cairo,Steel kettle 1.7L,Kitchen,Youssef,13,690,0.05,430
+SO-2025-00308,2025-07-21,Cairo,Desk fan 16in,Cooling,Karim,37,980,0.1,640
+SO-2025-00207,2025-07-21,Cairo,Hand mixer,Kitchen,Omar,71,760,0.05,480
+SO-2025-00996,2025-07-21,Cairo,Desk fan 16in,Cooling,Salma,57,980,0.08,640
+SO-2025-00271,2025-07-21,Delta,Steel kettle 1.7L,Kitchen,Youssef,23,690,0.0,430
+SO-2025-00808,2025-07-21,Alexandria,Hand mixer,Kitchen,Nour,42,760,0.08,480
+SO-2025-00152,2025-07-22,Delta,Hand mixer,Kitchen,Mona,18,760,0.08,480
+SO-2025-01395,2025-07-22,Cairo,Stand fan 18in,Cooling,Youssef,47,1450,0.1,980
+SO-2025-00233,2025-07-22,Cairo,Desk fan 16in,Cooling,Salma,44,980,0.05,640
+SO-2025-00436,2025-07-22,Alexandria,Desk fan 16in,Cooling,Karim,33,980,0.08,640
+SO-2025-01433,2025-07-22,Cairo,Steel kettle 1.7L,Kitchen,Mona,74,690,0.05,430
+SO-2025-00486,2025-07-22,Cairo,Stand fan 18in,Cooling,Nour,67,1450,0.08,980
+SO-2025-00183,2025-07-22,Delta,Blender 1000W,Kitchen,Mona,62,1350,0.0,900
+SO-2025-00717,2025-07-23,Cairo,Air cooler 25L,Cooling,Youssef,70,4200,0.1,3100
+SO-2025-00713,2025-07-24,Cairo,Desk fan 16in,Cooling,Nour,12,980,0.05,640
+SO-2025-00343,2025-07-24,Cairo,Desk fan 16in,Cooling,Karim,50,980,0.0,640
+SO-2025-00077,2025-07-24,Upper Egypt,Stand fan 18in,Cooling,Karim,17,1450,0.02,980
+SO-2025-00637,2025-07-24,Cairo,Stand fan 18in,Cooling,Omar,32,1450,0.02,980
+SO-2025-00665,2025-07-24,Alexandria,Stand fan 18in,Cooling,Mona,36,1450,0.0,980
+SO-2025-01341,2025-07-24,Alexandria,Stand fan 18in,Cooling,Youssef,22,1450,0.02,980
+SO-2025-00861,2025-07-24,Alexandria,Hand mixer,Kitchen,Omar,33,760,0.05,480
+SO-2025-01375,2025-07-25,Delta,Steel kettle 1.7L,Kitchen,Salma,44,690,0.0,430
+SO-2025-00604,2025-07-25,Alexandria,Stand fan 18in,Cooling,Karim,43,1450,0.0,980
+SO-2025-01336,2025-07-25,Upper Egypt,Hand mixer,Kitchen,Karim,26,760,0.02,480
+SO-2025-01456,2025-07-25,Cairo,Desk fan 16in,Cooling,Mona,16,980,0.0,640
+SO-2025-00779,2025-07-26,Alexandria,Blender 1000W,Kitchen,Salma,32,1350,0.05,900
+SO-2025-00831,2025-07-26,Upper Egypt,Air cooler 25L,Cooling,Omar,10,4200,0.05,3100
+SO-2025-01045,2025-07-26,Upper Egypt,Steel kettle 1.7L,Kitchen,Youssef,78,690,0.08,430
+SO-2025-00741,2025-07-26,Cairo,Stand fan 18in,Cooling,Omar,30,1450,0.0,980
+SO-2025-00999,2025-07-26,Cairo,Air cooler 25L,Cooling,Youssef,25,4200,0.08,3100
+SO-2025-00550,2025-07-26,Delta,Stand fan 18in,Cooling,Karim,12,1450,0.02,980
+SO-2025-00313,2025-07-26,Upper Egypt,Desk fan 16in,Cooling,Mona,55,980,0.0,640
+SO-2025-01020,2025-07-27,Cairo,Air cooler 25L,Cooling,Youssef,60,4200,0.1,3100
+SO-2025-01223,2025-07-27,Cairo,Desk fan 16in,Cooling,Youssef,58,980,0.05,640
+SO-2025-00093,2025-07-27,Alexandria,Steel kettle 1.7L,Kitchen,Mona,76,690,0.05,430
+SO-2025-00771,2025-07-27,Upper Egypt,Hand mixer,Kitchen,Omar,42,760,0.05,480
+SO-2025-00721,2025-07-27,Cairo,Blender 1000W,Kitchen,Mona,77,1350,0.02,900
+SO-2025-00579,2025-07-27,Delta,Stand fan 18in,Cooling,Nour,50,1450,0.1,980
+SO-2025-00956,2025-07-28,Upper Egypt,Steel kettle 1.7L,Kitchen,Salma,37,690,0.05,430
+SO-2025-00660,2025-07-28,Upper Egypt,Air cooler 25L,Cooling,Karim,25,4200,0.02,3100
+SO-2025-00825,2025-07-28,Cairo,Stand fan 18in,Cooling,Salma,71,1450,0.05,980
+SO-2025-00627,2025-07-28,Alexandria,Stand fan 18in,Cooling,Nour,37,1450,0.08,980
+SO-2025-00588,2025-07-28,Cairo,Steel kettle 1.7L,Kitchen,Karim,48,690,0.08,430
+SO-2025-01385,2025-08-01,Cairo,Steel kettle 1.7L,Kitchen,Omar,47,690,0.05,430
+SO-2025-01274,2025-08-01,Cairo,Steel kettle 1.7L,Kitchen,Karim,44,690,0.0,430
+SO-2025-01210,2025-08-01,Cairo,Hand mixer,Kitchen,Mona,79,760,0.08,480
+SO-2025-00466,2025-08-01,Alexandria,Steel kettle 1.7L,Kitchen,Youssef,70,690,0.02,430
+SO-2025-01275,2025-08-01,Cairo,Hand mixer,Kitchen,Karim,53,760,0.1,480
+SO-2025-00563,2025-08-01,Alexandria,Air cooler 25L,Cooling,Salma,58,4200,0.1,3100
+SO-2025-00194,2025-08-01,Alexandria,Stand fan 18in,Cooling,Karim,78,1450,0.1,980
+SO-2025-00853,2025-08-02,Cairo,Hand mixer,Kitchen,Nour,35,760,0.0,480
+SO-2025-01427,2025-08-02,Cairo,Air cooler 25L,Cooling,Salma,48,4200,0.0,3100
+SO-2025-00967,2025-08-02,Upper Egypt,Hand mixer,Kitchen,Salma,40,760,0.1,480
+SO-2025-00095,2025-08-02,Alexandria,Blender 1000W,Kitchen,Mona,62,1350,0.0,900
+SO-2025-01098,2025-08-02,Upper Egypt,Stand fan 18in,Cooling,Mona,10,1450,0.02,980
+SO-2025-01120,2025-08-03,Cairo,Steel kettle 1.7L,Kitchen,Nour,25,690,0.05,430
+SO-2025-01245,2025-08-03,Delta,Stand fan 18in,Cooling,Salma,70,1450,0.05,980
+SO-2025-00043,2025-08-03,Upper Egypt,Stand fan 18in,Cooling,Karim,39,1450,0.02,980
+SO-2025-01289,2025-08-04,Delta,Steel kettle 1.7L,Kitchen,Omar,58,690,0.0,430
+SO-2025-00006,2025-08-04,Alexandria,Stand fan 18in,Cooling,Mona,38,1450,0.02,980
+SO-2025-00520,2025-08-04,Delta,Desk fan 16in,Cooling,Salma,25,980,0.08,640
+SO-2025-00360,2025-08-04,Alexandria,Stand fan 18in,Cooling,Karim,57,1450,0.05,980
+SO-2025-00097,2025-08-04,Alexandria,Blender 1000W,Kitchen,Nour,36,1350,0.05,900
+SO-2025-01373,2025-08-04,Cairo,Hand mixer,Kitchen,Youssef,25,760,0.08,480
+SO-2025-01094,2025-08-05,Cairo,Air cooler 25L,Cooling,Mona,60,4200,0.05,3100
+SO-2025-01168,2025-08-05,Cairo,Steel kettle 1.7L,Kitchen,Mona,43,690,0.0,430
+SO-2025-00782,2025-08-06,Cairo,Air cooler 25L,Cooling,Youssef,60,4200,0.08,3100
+SO-2025-00531,2025-08-06,Upper Egypt,Air cooler 25L,Cooling,Salma,64,4200,0.1,3100
+SO-2025-00296,2025-08-06,Delta,Desk fan 16in,Cooling,Salma,54,980,0.1,640
+SO-2025-00192,2025-08-06,Upper Egypt,Stand fan 18in,Cooling,Mona,24,1450,0.0,980
+SO-2025-01256,2025-08-06,Cairo,Desk fan 16in,Cooling,Mona,40,980,0.05,640
+SO-2025-01154,2025-08-07,Delta,Stand fan 18in,Cooling,Nour,72,1450,0.0,980
+SO-2025-00528,2025-08-07,Cairo,Blender 1000W,Kitchen,Salma,68,1350,0.02,900
+SO-2025-01372,2025-08-07,Delta,Steel kettle 1.7L,Kitchen,Omar,33,690,0.02,430
+SO-2025-01363,2025-08-07,Cairo,Blender 1000W,Kitchen,Nour,63,1350,0.0,900
+SO-2025-00140,2025-08-07,Cairo,Desk fan 16in,Cooling,Nour,72,980,0.02,640
+SO-2025-00162,2025-08-07,Cairo,Blender 1000W,Kitchen,Mona,41,1350,0.0,900
+SO-2025-00634,2025-08-07,Cairo,Hand mixer,Kitchen,Youssef,40,760,0.08,480
+SO-2025-00829,2025-08-07,Cairo,Stand fan 18in,Cooling,Karim,44,1450,0.08,980
+SO-2025-00857,2025-08-07,Upper Egypt,Oil heater,Heating,Karim,69,2300,0.05,1650
+SO-2025-01190,2025-08-08,Cairo,Steel kettle 1.7L,Kitchen,Youssef,79,690,0.0,430
+SO-2025-01019,2025-08-08,Alexandria,Hand mixer,Kitchen,Youssef,36,760,0.08,480
+SO-2025-01016,2025-08-08,Delta,Air cooler 25L,Cooling,Salma,6,4200,0.1,3100
+SO-2025-00963,2025-08-08,Cairo,Desk fan 16in,Cooling,Karim,32,980,0.1,640
+SO-2025-00049,2025-08-08,Delta,Blender 1000W,Kitchen,Mona,64,1350,0.05,900
+SO-2025-00575,2025-08-08,Delta,Hand mixer,Kitchen,Karim,53,760,0.05,480
+SO-2025-00321,2025-08-09,Cairo,Steel kettle 1.7L,Kitchen,Mona,68,690,0.0,430
+SO-2025-01425,2025-08-09,Alexandria,Desk fan 16in,Cooling,Mona,61,980,0.0,640
+SO-2025-00983,2025-08-09,Delta,Blender 1000W,Kitchen,Nour,51,1350,0.0,900
+SO-2025-00033,2025-08-09,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,15,690,0.0,430
+SO-2025-01106,2025-08-10,Delta,Air cooler 25L,Cooling,Mona,61,4200,0.0,3100
+SO-2025-01259,2025-08-10,Alexandria,Hand mixer,Kitchen,Mona,29,760,0.1,480
+SO-2025-01251,2025-08-10,Delta,Fan heater,Heating,Mona,37,1100,0.0,720
+SO-2025-00625,2025-08-10,Cairo,Steel kettle 1.7L,Kitchen,Youssef,6,690,0.1,430
+SO-2025-00226,2025-08-10,Alexandria,Hand mixer,Kitchen,Youssef,72,760,0.02,480
+SO-2025-00792,2025-08-11,Alexandria,Stand fan 18in,Cooling,Youssef,45,1450,0.1,980
+SO-2025-00601,2025-08-11,Alexandria,Blender 1000W,Kitchen,Omar,35,1350,0.05,900
+SO-2025-01417,2025-08-11,Upper Egypt,Desk fan 16in,Cooling,Omar,16,980,0.0,640
+SO-2025-00342,2025-08-11,Upper Egypt,Blender 1000W,Kitchen,Karim,44,1350,0.08,900
+SO-2025-00348,2025-08-11,Cairo,Air cooler 25L,Cooling,Karim,47,4200,0.02,3100
+SO-2025-00484,2025-08-11,Delta,Steel kettle 1.7L,Kitchen,Nour,69,690,0.0,430
+SO-2025-01196,2025-08-11,Alexandria,Stand fan 18in,Cooling,Salma,47,1450,0.02,980
+SO-2025-01446,2025-08-12,Delta,Desk fan 16in,Cooling,Omar,72,980,0.02,640
+SO-2025-00037,2025-08-12,Cairo,Steel kettle 1.7L,Kitchen,Karim,11,690,0.02,430
+SO-2025-00804,2025-08-12,Cairo,Desk fan 16in,Cooling,Youssef,61,980,0.05,640
+SO-2025-00635,2025-08-12,Upper Egypt,Fan heater,Heating,Karim,17,1100,0.02,720
+SO-2025-01414,2025-08-12,Cairo,Air cooler 25L,Cooling,Nour,6,4200,0.08,3100
+SO-2025-00447,2025-08-13,Upper Egypt,Air cooler 25L,Cooling,Omar,62,4200,0.0,3100
+SO-2025-00479,2025-08-13,Delta,Air cooler 25L,Cooling,Youssef,29,4200,0.08,3100
+SO-2025-00684,2025-08-13,Upper Egypt,Stand fan 18in,Cooling,Youssef,35,1450,0.0,980
+SO-2025-01436,2025-08-13,Delta,Desk fan 16in,Cooling,Mona,17,980,0.0,640
+SO-2025-01463,2025-08-14,Upper Egypt,Desk fan 16in,Cooling,Youssef,78,980,0.05,640
+SO-2025-01294,2025-08-14,Alexandria,Air cooler 25L,Cooling,Salma,67,4200,0.0,3100
+SO-2025-01052,2025-08-14,Cairo,Hand mixer,Kitchen,Salma,23,760,0.08,480
+SO-2025-00769,2025-08-14,Cairo,Oil heater,Heating,Salma,68,2300,0.1,1650
+SO-2025-00827,2025-08-14,Alexandria,Steel kettle 1.7L,Kitchen,Karim,75,690,0.0,430
+SO-2025-01212,2025-08-15,Alexandria,Stand fan 18in,Cooling,Nour,14,1450,0.08,980
+SO-2025-01205,2025-08-15,Delta,Hand mixer,Kitchen,Salma,21,760,0.0,480
+SO-2025-00328,2025-08-15,Upper Egypt,Hand mixer,Kitchen,Karim,12,760,0.02,480
+SO-2025-00668,2025-08-15,Cairo,Hand mixer,Kitchen,Nour,31,760,0.0,480
+SO-2025-00014,2025-08-16,Alexandria,Steel kettle 1.7L,Kitchen,Mona,76,690,0.0,430
+SO-2025-00730,2025-08-16,Alexandria,Steel kettle 1.7L,Kitchen,Omar,33,690,0.08,430
+SO-2025-01146,2025-08-16,Delta,Stand fan 18in,Cooling,Omar,44,1450,0.08,980
+SO-2025-01013,2025-08-16,Cairo,Desk fan 16in,Cooling,Youssef,54,980,0.08,640
+SO-2025-00727,2025-08-16,Delta,Blender 1000W,Kitchen,Nour,24,1350,0.0,900
+SO-2025-00019,2025-08-17,Alexandria,Blender 1000W,Kitchen,Salma,9,1350,0.0,900
+SO-2025-00559,2025-08-17,Upper Egypt,Stand fan 18in,Cooling,Karim,20,1450,0.0,980
+SO-2025-00282,2025-08-17,Alexandria,Stand fan 18in,Cooling,Omar,25,1450,0.05,980
+SO-2025-00750,2025-08-17,Cairo,Blender 1000W,Kitchen,Karim,71,1350,0.1,900
+SO-2025-00415,2025-08-17,Delta,Fan heater,Heating,Karim,54,1100,0.05,720
+SO-2025-01159,2025-08-17,Cairo,Stand fan 18in,Cooling,Nour,70,1450,0.02,980
+SO-2025-00743,2025-08-17,Upper Egypt,Hand mixer,Kitchen,Mona,46,760,0.0,480
+SO-2025-01228,2025-08-17,Delta,Stand fan 18in,Cooling,Nour,76,1450,0.02,980
+SO-2025-00887,2025-08-17,Delta,Steel kettle 1.7L,Kitchen,Youssef,21,690,0.0,430
+SO-2025-00679,2025-08-18,Cairo,Hand mixer,Kitchen,Salma,20,760,0.08,480
+SO-2025-01308,2025-08-18,Delta,Air cooler 25L,Cooling,Nour,72,4200,0.05,3100
+SO-2025-01438,2025-08-18,Delta,Desk fan 16in,Cooling,Omar,53,980,0.08,640
+SO-2025-01319,2025-08-18,Cairo,Steel kettle 1.7L,Kitchen,Omar,78,690,0.05,430
+SO-2025-01492,2025-08-18,Delta,Blender 1000W,Kitchen,Karim,33,1350,0.02,900
+SO-2025-00633,2025-08-19,Cairo,Hand mixer,Kitchen,Karim,52,760,0.02,480
+SO-2025-00592,2025-08-19,Delta,Hand mixer,Kitchen,Salma,28,760,0.1,480
+SO-2025-00329,2025-08-19,Cairo,Blender 1000W,Kitchen,Mona,25,1350,0.0,900
+SO-2025-01123,2025-08-19,Delta,Stand fan 18in,Cooling,Karim,28,1450,0.08,980
+SO-2025-00840,2025-08-19,Alexandria,Steel kettle 1.7L,Kitchen,Youssef,26,690,0.0,430
+SO-2025-00797,2025-08-19,Cairo,Hand mixer,Kitchen,Salma,76,760,0.0,480
+SO-2025-00590,2025-08-19,Alexandria,Air cooler 25L,Cooling,Youssef,7,4200,0.0,3100
+SO-2025-00405,2025-08-19,Alexandria,Stand fan 18in,Cooling,Youssef,25,1450,0.0,980
+SO-2025-00274,2025-08-19,Alexandria,Hand mixer,Kitchen,Nour,53,760,0.02,480
+SO-2025-00052,2025-08-19,Upper Egypt,Desk fan 16in,Cooling,Omar,17,980,0.02,640
+SO-2025-00269,2025-08-20,Upper Egypt,Stand fan 18in,Cooling,Karim,45,1450,0.0,980
+SO-2025-01147,2025-08-20,Cairo,Stand fan 18in,Cooling,Salma,46,1450,0.02,980
+SO-2025-00518,2025-08-20,Alexandria,Desk fan 16in,Cooling,Salma,78,980,0.05,640
+SO-2025-00539,2025-08-21,Delta,Desk fan 16in,Cooling,Nour,57,980,0.02,640
+SO-2025-00971,2025-08-21,Alexandria,Hand mixer,Kitchen,Nour,10,760,0.05,480
+SO-2025-01337,2025-08-21,Cairo,Blender 1000W,Kitchen,Youssef,11,1350,0.0,900
+SO-2025-01496,2025-08-21,Alexandria,Stand fan 18in,Cooling,Mona,11,1450,0.0,980
+SO-2025-01405,2025-08-22,Upper Egypt,Fan heater,Heating,Omar,45,1100,0.02,720
+SO-2025-01402,2025-08-22,Delta,Steel kettle 1.7L,Kitchen,Youssef,22,690,0.02,430
+SO-2025-01291,2025-08-22,Cairo,Stand fan 18in,Cooling,Nour,51,1450,0.08,980
+SO-2025-01231,2025-08-22,Delta,Blender 1000W,Kitchen,Karim,65,1350,0.08,900
+SO-2025-01453,2025-08-22,Upper Egypt,Air cooler 25L,Cooling,Mona,44,4200,0.0,3100
+SO-2025-00524,2025-08-22,Alexandria,Stand fan 18in,Cooling,Youssef,57,1450,0.0,980
+SO-2025-00387,2025-08-22,Cairo,Hand mixer,Kitchen,Karim,7,760,0.1,480
+SO-2025-01001,2025-08-22,Upper Egypt,Stand fan 18in,Cooling,Mona,63,1450,0.0,980
+SO-2025-01305,2025-08-22,Alexandria,Stand fan 18in,Cooling,Salma,51,1450,0.0,980
+SO-2025-00630,2025-08-22,Cairo,Steel kettle 1.7L,Kitchen,Karim,49,690,0.1,430
+SO-2025-00552,2025-08-23,Upper Egypt,Air cooler 25L,Cooling,Salma,41,4200,0.05,3100
+SO-2025-00353,2025-08-23,Delta,Desk fan 16in,Cooling,Nour,46,980,0.05,640
+SO-2025-00608,2025-08-23,Cairo,Stand fan 18in,Cooling,Karim,67,1450,0.08,980
+SO-2025-00127,2025-08-23,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,34,690,0.05,430
+SO-2025-01243,2025-08-23,Cairo,Steel kettle 1.7L,Kitchen,Karim,6,690,0.08,430
+SO-2025-00768,2025-08-24,Cairo,Air cooler 25L,Cooling,Youssef,38,4200,0.05,3100
+SO-2025-00169,2025-08-24,Upper Egypt,Hand mixer,Kitchen,Mona,68,760,0.05,480
+SO-2025-00644,2025-08-24,Delta,Stand fan 18in,Cooling,Salma,33,1450,0.02,980
+SO-2025-00869,2025-08-24,Cairo,Desk fan 16in,Cooling,Youssef,16,980,0.0,640
+SO-2025-01360,2025-08-25,Upper Egypt,Blender 1000W,Kitchen,Nour,45,1350,0.0,900
+SO-2025-00724,2025-08-25,Upper Egypt,Desk fan 16in,Cooling,Youssef,69,980,0.1,640
+SO-2025-01429,2025-08-25,Delta,Hand mixer,Kitchen,Salma,47,760,0.0,480
+SO-2025-00112,2025-08-25,Alexandria,Air cooler 25L,Cooling,Salma,26,4200,0.05,3100
+SO-2025-00662,2025-08-25,Delta,Air cooler 25L,Cooling,Youssef,47,4200,0.02,3100
+SO-2025-00381,2025-08-25,Cairo,Desk fan 16in,Cooling,Omar,57,980,0.1,640
+SO-2025-01392,2025-08-26,Delta,Fan heater,Heating,Mona,13,1100,0.05,720
+SO-2025-01484,2025-08-26,Cairo,Hand mixer,Kitchen,Youssef,48,760,0.0,480
+SO-2025-00231,2025-08-26,Upper Egypt,Hand mixer,Kitchen,Youssef,51,760,0.0,480
+SO-2025-01449,2025-08-26,Cairo,Steel kettle 1.7L,Kitchen,Karim,26,690,0.05,430
+SO-2025-01232,2025-08-26,Delta,Steel kettle 1.7L,Kitchen,Karim,29,690,0.05,430
+SO-2025-01155,2025-08-27,Alexandria,Air cooler 25L,Cooling,Omar,23,4200,0.0,3100
+SO-2025-00821,2025-08-27,Cairo,Stand fan 18in,Cooling,Omar,65,1450,0.05,980
+SO-2025-00572,2025-08-27,Delta,Steel kettle 1.7L,Kitchen,Nour,56,690,0.05,430
+SO-2025-00287,2025-08-27,Cairo,Hand mixer,Kitchen,Nour,13,760,0.05,480
+SO-2025-00789,2025-08-27,Cairo,Steel kettle 1.7L,Kitchen,Mona,73,690,0.02,430
+SO-2025-01488,2025-08-27,Delta,Steel kettle 1.7L,Kitchen,Omar,33,690,0.05,430
+SO-2025-00817,2025-08-27,Cairo,Steel kettle 1.7L,Kitchen,Salma,73,690,0.05,430
+SO-2025-01344,2025-08-27,Alexandria,Blender 1000W,Kitchen,Salma,48,1350,0.05,900
+SO-2025-01164,2025-08-28,Delta,Blender 1000W,Kitchen,Salma,37,1350,0.05,900
+SO-2025-00124,2025-08-28,Cairo,Blender 1000W,Kitchen,Nour,31,1350,0.1,900
+SO-2025-00934,2025-09-01,Delta,Stand fan 18in,Cooling,Karim,50,1450,0.08,980
+SO-2025-01378,2025-09-01,Delta,Air cooler 25L,Cooling,Karim,21,4200,0.0,3100
+SO-2025-01495,2025-09-01,Cairo,Stand fan 18in,Cooling,Mona,75,1450,0.0,980
+SO-2025-01238,2025-09-01,Alexandria,Stand fan 18in,Cooling,Karim,6,1450,0.0,980
+SO-2025-00341,2025-09-01,Upper Egypt,Stand fan 18in,Cooling,Karim,25,1450,0.08,980
+SO-2025-00496,2025-09-02,Upper Egypt,Blender 1000W,Kitchen,Karim,51,1350,0.1,900
+SO-2025-00178,2025-09-02,Delta,Blender 1000W,Kitchen,Nour,40,1350,0.0,900
+SO-2025-00974,2025-09-02,Upper Egypt,Desk fan 16in,Cooling,Omar,54,980,0.08,640
+SO-2025-00873,2025-09-02,Cairo,Hand mixer,Kitchen,Omar,70,760,0.0,480
+SO-2025-01286,2025-09-02,Upper Egypt,Air cooler 25L,Cooling,Salma,36,4200,0.1,3100
+SO-2025-01099,2025-09-02,Alexandria,Hand mixer,Kitchen,Mona,64,760,0.0,480
+SO-2025-00021,2025-09-02,Cairo,Stand fan 18in,Cooling,Salma,59,1450,0.0,980
+SO-2025-00919,2025-09-02,Alexandria,Hand mixer,Kitchen,Youssef,10,760,0.08,480
+SO-2025-00718,2025-09-03,Upper Egypt,Oil heater,Heating,Youssef,59,2300,0.02,1650
+SO-2025-00655,2025-09-03,Delta,Desk fan 16in,Cooling,Nour,73,980,0.08,640
+SO-2025-01271,2025-09-03,Cairo,Blender 1000W,Kitchen,Omar,9,1350,0.05,900
+SO-2025-00298,2025-09-04,Delta,Desk fan 16in,Cooling,Omar,24,980,0.02,640
+SO-2025-01401,2025-09-04,Alexandria,Hand mixer,Kitchen,Youssef,45,760,0.0,480
+SO-2025-00440,2025-09-04,Upper Egypt,Steel kettle 1.7L,Kitchen,Karim,16,690,0.0,430
+SO-2025-00871,2025-09-04,Cairo,Stand fan 18in,Cooling,Salma,77,1450,0.0,980
+SO-2025-00612,2025-09-04,Alexandria,Stand fan 18in,Cooling,Salma,49,1450,0.08,980
+SO-2025-00503,2025-09-05,Cairo,Hand mixer,Kitchen,Mona,47,760,0.1,480
+SO-2025-00423,2025-09-05,Upper Egypt,Air cooler 25L,Cooling,Omar,15,4200,0.05,3100
+SO-2025-00139,2025-09-05,Cairo,Steel kettle 1.7L,Kitchen,Salma,15,690,0.1,430
+SO-2025-01047,2025-09-06,Cairo,Oil heater,Heating,Karim,15,2300,0.0,1650
+SO-2025-01442,2025-09-06,Alexandria,Blender 1000W,Kitchen,Omar,11,1350,0.1,900
+SO-2025-01299,2025-09-07,Alexandria,Stand fan 18in,Cooling,Karim,74,1450,0.05,980
+SO-2025-01032,2025-09-07,Alexandria,Air cooler 25L,Cooling,Mona,43,4200,0.05,3100
+SO-2025-00442,2025-09-07,Delta,Blender 1000W,Kitchen,Omar,63,1350,0.05,900
+SO-2025-01012,2025-09-07,Delta,Blender 1000W,Kitchen,Karim,74,1350,0.02,900
+SO-2025-01063,2025-09-09,Delta,Desk fan 16in,Cooling,Nour,41,980,0.05,640
+SO-2025-00253,2025-09-09,Upper Egypt,Stand fan 18in,Cooling,Youssef,39,1450,0.0,980
+SO-2025-01420,2025-09-09,Delta,Air cooler 25L,Cooling,Youssef,50,4200,0.0,3100
+SO-2025-00700,2025-09-09,Alexandria,Hand mixer,Kitchen,Karim,32,760,0.0,480
+SO-2025-00954,2025-09-10,Cairo,Desk fan 16in,Cooling,Youssef,24,980,0.0,640
+SO-2025-01107,2025-09-11,Upper Egypt,Desk fan 16in,Cooling,Mona,49,980,0.0,640
+SO-2025-00459,2025-09-11,Alexandria,Air cooler 25L,Cooling,Youssef,6,4200,0.1,3100
+SO-2025-01254,2025-09-11,Cairo,Air cooler 25L,Cooling,Omar,23,4200,0.1,3100
+SO-2025-01355,2025-09-11,Alexandria,Blender 1000W,Kitchen,Youssef,7,1350,0.0,900
+SO-2025-01440,2025-09-12,Cairo,Stand fan 18in,Cooling,Youssef,74,1450,0.05,980
+SO-2025-00785,2025-09-12,Upper Egypt,Stand fan 18in,Cooling,Omar,33,1450,0.0,980
+SO-2025-01374,2025-09-13,Cairo,Stand fan 18in,Cooling,Nour,33,1450,0.02,980
+SO-2025-01269,2025-09-13,Alexandria,Blender 1000W,Kitchen,Nour,73,1350,0.02,900
+SO-2025-01497,2025-09-13,Alexandria,Air cooler 25L,Cooling,Karim,68,4200,0.1,3100
+SO-2025-01039,2025-09-13,Cairo,Stand fan 18in,Cooling,Omar,69,1450,0.05,980
+SO-2025-00064,2025-09-13,Upper Egypt,Steel kettle 1.7L,Kitchen,Nour,14,690,0.1,430
+SO-2025-00302,2025-09-13,Cairo,Steel kettle 1.7L,Kitchen,Nour,49,690,0.05,430
+SO-2025-00921,2025-09-13,Cairo,Hand mixer,Kitchen,Omar,63,760,0.05,480
+SO-2025-01321,2025-09-13,Cairo,Desk fan 16in,Cooling,Youssef,30,980,0.1,640
+SO-2025-00846,2025-09-13,Delta,Blender 1000W,Kitchen,Youssef,75,1350,0.0,900
+SO-2025-00435,2025-09-13,Upper Egypt,Stand fan 18in,Cooling,Mona,36,1450,0.0,980
+SO-2025-01283,2025-09-14,Upper Egypt,Oil heater,Heating,Omar,56,2300,0.05,1650
+SO-2025-01029,2025-09-14,Alexandria,Blender 1000W,Kitchen,Omar,33,1350,0.1,900
+SO-2025-00492,2025-09-14,Cairo,Desk fan 16in,Cooling,Salma,12,980,0.0,640
+SO-2025-00854,2025-09-14,Cairo,Hand mixer,Kitchen,Youssef,48,760,0.0,480
+SO-2025-00110,2025-09-15,Delta,Stand fan 18in,Cooling,Nour,18,1450,0.02,980
+SO-2025-00320,2025-09-15,Alexandria,Stand fan 18in,Cooling,Karim,79,1450,0.05,980
+SO-2025-00753,2025-09-16,Alexandria,Air cooler 25L,Cooling,Karim,17,4200,0.0,3100
+SO-2025-00969,2025-09-16,Alexandria,Air cooler 25L,Cooling,Youssef,20,4200,0.05,3100
+SO-2025-00327,2025-09-16,Alexandria,Steel kettle 1.7L,Kitchen,Mona,43,690,0.05,430
+SO-2025-00754,2025-09-17,Alexandria,Stand fan 18in,Cooling,Karim,15,1450,0.0,980
+SO-2025-00238,2025-09-17,Alexandria,Hand mixer,Kitchen,Mona,20,760,0.0,480
+SO-2025-00403,2025-09-17,Alexandria,Hand mixer,Kitchen,Omar,58,760,0.05,480
+SO-2025-01058,2025-09-17,Cairo,Desk fan 16in,Cooling,Mona,35,980,0.05,640
+SO-2025-00478,2025-09-17,Upper Egypt,Hand mixer,Kitchen,Youssef,33,760,0.05,480
+SO-2025-01091,2025-09-18,Delta,Blender 1000W,Kitchen,Nour,36,1350,0.0,900
+SO-2025-00458,2025-09-18,Upper Egypt,Air cooler 25L,Cooling,Salma,57,4200,0.05,3100
+SO-2025-00402,2025-09-18,Cairo,Hand mixer,Kitchen,Omar,68,760,0.02,480
+SO-2025-00293,2025-09-19,Alexandria,Desk fan 16in,Cooling,Omar,27,980,0.0,640
+SO-2025-00896,2025-09-19,Cairo,Desk fan 16in,Cooling,Salma,34,980,0.02,640
+SO-2025-00180,2025-09-20,Delta,Air cooler 25L,Cooling,Karim,42,4200,0.0,3100
+SO-2025-00809,2025-09-20,Cairo,Hand mixer,Kitchen,Salma,42,760,0.0,480
+SO-2025-01128,2025-09-20,Delta,Hand mixer,Kitchen,Youssef,16,760,0.1,480
+SO-2025-00356,2025-09-20,Alexandria,Hand mixer,Kitchen,Mona,48,760,0.0,480
+SO-2025-00449,2025-09-21,Alexandria,Steel kettle 1.7L,Kitchen,Mona,15,690,0.05,430
+SO-2025-00844,2025-09-21,Cairo,Steel kettle 1.7L,Kitchen,Karim,41,690,0.0,430
+SO-2025-01102,2025-09-21,Cairo,Steel kettle 1.7L,Kitchen,Omar,14,690,0.0,430
+SO-2025-01010,2025-09-21,Cairo,Hand mixer,Kitchen,Karim,50,760,0.02,480
+SO-2025-00639,2025-09-22,Upper Egypt,Desk fan 16in,Cooling,Karim,14,980,0.0,640
+SO-2025-01185,2025-09-22,Cairo,Oil heater,Heating,Mona,49,2300,0.0,1650
+SO-2025-00147,2025-09-22,Delta,Stand fan 18in,Cooling,Karim,33,1450,0.02,980
+SO-2025-00151,2025-09-22,Alexandria,Blender 1000W,Kitchen,Nour,10,1350,0.0,900
+SO-2025-01221,2025-09-22,Cairo,Desk fan 16in,Cooling,Salma,21,980,0.0,640
+SO-2025-00086,2025-09-22,Alexandria,Desk fan 16in,Cooling,Youssef,34,980,0.0,640
+SO-2025-00062,2025-09-23,Alexandria,Desk fan 16in,Cooling,Karim,26,980,0.05,640
+SO-2025-00936,2025-09-23,Alexandria,Stand fan 18in,Cooling,Mona,36,1450,0.05,980
+SO-2025-01262,2025-09-23,Delta,Steel kettle 1.7L,Kitchen,Nour,45,690,0.0,430
+SO-2025-00137,2025-09-23,Delta,Blender 1000W,Kitchen,Karim,73,1350,0.02,900
+SO-2025-00346,2025-09-23,Delta,Blender 1000W,Kitchen,Salma,41,1350,0.08,900
+SO-2025-01365,2025-09-23,Upper Egypt,Steel kettle 1.7L,Kitchen,Karim,32,690,0.0,430
+SO-2025-01270,2025-09-24,Alexandria,Desk fan 16in,Cooling,Salma,56,980,0.05,640
+SO-2025-00392,2025-09-24,Cairo,Stand fan 18in,Cooling,Youssef,62,1450,0.0,980
+SO-2025-00659,2025-09-25,Cairo,Hand mixer,Kitchen,Omar,35,760,0.0,480
+SO-2025-01439,2025-09-26,Cairo,Blender 1000W,Kitchen,Omar,13,1350,0.0,900
+SO-2025-00379,2025-09-26,Upper Egypt,Air cooler 25L,Cooling,Youssef,20,4200,0.05,3100
+SO-2025-00057,2025-09-26,Cairo,Desk fan 16in,Cooling,Mona,42,980,0.0,640
+SO-2025-01171,2025-09-26,Alexandria,Steel kettle 1.7L,Kitchen,Omar,73,690,0.0,430
+SO-2025-00101,2025-09-27,Cairo,Hand mixer,Kitchen,Nour,61,760,0.02,480
+SO-2025-00504,2025-09-27,Cairo,Stand fan 18in,Cooling,Nour,19,1450,0.05,980
+SO-2025-00133,2025-09-27,Delta,Desk fan 16in,Cooling,Mona,10,980,0.05,640
+SO-2025-00670,2025-09-28,Upper Egypt,Air cooler 25L,Cooling,Salma,42,4200,0.0,3100
+SO-2025-01424,2025-09-28,Cairo,Steel kettle 1.7L,Kitchen,Mona,60,690,0.08,430
+SO-2025-01138,2025-09-28,Cairo,Stand fan 18in,Cooling,Salma,24,1450,0.0,980
+SO-2025-01234,2025-09-28,Cairo,Steel kettle 1.7L,Kitchen,Omar,28,690,0.0,430
+SO-2025-01339,2025-10-01,Delta,Steel kettle 1.7L,Kitchen,Mona,22,690,0.0,430
+SO-2025-01383,2025-10-02,Alexandria,Desk fan 16in,Cooling,Omar,41,980,0.0,640
+SO-2025-01225,2025-10-02,Cairo,Blender 1000W,Kitchen,Omar,58,1350,0.0,900
+SO-2025-00065,2025-10-03,Delta,Oil heater,Heating,Salma,50,2300,0.0,1650
+SO-2025-00301,2025-10-03,Delta,Steel kettle 1.7L,Kitchen,Karim,45,690,0.05,430
+SO-2025-00982,2025-10-03,Cairo,Oil heater,Heating,Youssef,27,2300,0.02,1650
+SO-2025-01272,2025-10-04,Alexandria,Hand mixer,Kitchen,Nour,77,760,0.02,480
+SO-2025-00323,2025-10-04,Cairo,Fan heater,Heating,Omar,31,1100,0.02,720
+SO-2025-01304,2025-10-05,Alexandria,Hand mixer,Kitchen,Karim,22,760,0.1,480
+SO-2025-00433,2025-10-05,Cairo,Steel kettle 1.7L,Kitchen,Nour,24,690,0.05,430
+SO-2025-00156,2025-10-06,Cairo,Fan heater,Heating,Mona,57,1100,0.0,720
+SO-2025-00332,2025-10-06,Cairo,Blender 1000W,Kitchen,Salma,40,1350,0.02,900
+SO-2025-01314,2025-10-06,Cairo,Steel kettle 1.7L,Kitchen,Karim,35,690,0.0,430
+SO-2025-00521,2025-10-07,Delta,Desk fan 16in,Cooling,Omar,12,980,0.08,640
+SO-2025-00410,2025-10-07,Cairo,Steel kettle 1.7L,Kitchen,Youssef,78,690,0.08,430
+SO-2025-00069,2025-10-08,Cairo,Fan heater,Heating,Salma,32,1100,0.08,720
+SO-2025-01445,2025-10-09,Delta,Steel kettle 1.7L,Kitchen,Youssef,61,690,0.1,430
+SO-2025-00102,2025-10-09,Delta,Blender 1000W,Kitchen,Omar,42,1350,0.05,900
+SO-2025-00745,2025-10-09,Delta,Desk fan 16in,Cooling,Mona,57,980,0.0,640
+SO-2025-01298,2025-10-09,Alexandria,Stand fan 18in,Cooling,Karim,30,1450,0.1,980
+SO-2025-00587,2025-10-10,Alexandria,Steel kettle 1.7L,Kitchen,Omar,72,690,0.05,430
+SO-2025-00419,2025-10-11,Alexandria,Fan heater,Heating,Youssef,68,1100,0.02,720
+SO-2025-00294,2025-10-11,Cairo,Steel kettle 1.7L,Kitchen,Mona,78,690,0.08,430
+SO-2025-00098,2025-10-11,Alexandria,Steel kettle 1.7L,Kitchen,Omar,53,690,0.05,430
+SO-2025-00606,2025-10-12,Cairo,Blender 1000W,Kitchen,Mona,74,1350,0.05,900
+SO-2025-00013,2025-10-12,Alexandria,Hand mixer,Kitchen,Youssef,48,760,0.05,480
+SO-2025-00141,2025-10-12,Cairo,Hand mixer,Kitchen,Karim,33,760,0.0,480
+SO-2025-01240,2025-10-13,Delta,Hand mixer,Kitchen,Karim,9,760,0.05,480
+SO-2025-00089,2025-10-13,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,65,690,0.02,430
+SO-2025-00044,2025-10-13,Cairo,Steel kettle 1.7L,Kitchen,Omar,21,690,0.05,430
+SO-2025-00242,2025-10-13,Cairo,Stand fan 18in,Cooling,Karim,71,1450,0.0,980
+SO-2025-00811,2025-10-13,Cairo,Blender 1000W,Kitchen,Mona,57,1350,0.0,900
+SO-2025-00059,2025-10-14,Alexandria,Blender 1000W,Kitchen,Karim,69,1350,0.08,900
+SO-2025-00225,2025-10-15,Cairo,Oil heater,Heating,Omar,37,2300,0.02,1650
+SO-2025-01152,2025-10-15,Cairo,Fan heater,Heating,Nour,65,1100,0.0,720
+SO-2025-00708,2025-10-16,Delta,Stand fan 18in,Cooling,Salma,28,1450,0.08,980
+SO-2025-01023,2025-10-16,Cairo,Hand mixer,Kitchen,Omar,46,760,0.0,480
+SO-2025-00035,2025-10-17,Alexandria,Stand fan 18in,Cooling,Salma,73,1450,0.05,980
+SO-2025-00439,2025-10-17,Cairo,Stand fan 18in,Cooling,Nour,25,1450,0.0,980
+SO-2025-00393,2025-10-17,Cairo,Fan heater,Heating,Nour,58,1100,0.02,720
+SO-2025-00310,2025-10-17,Cairo,Steel kettle 1.7L,Kitchen,Salma,62,690,0.0,430
+SO-2025-00613,2025-10-18,Alexandria,Blender 1000W,Kitchen,Mona,25,1350,0.02,900
+SO-2025-00680,2025-10-18,Delta,Hand mixer,Kitchen,Youssef,59,760,0.05,480
+SO-2025-00384,2025-10-18,Cairo,Stand fan 18in,Cooling,Youssef,5,1450,0.05,980
+SO-2025-00611,2025-10-18,Upper Egypt,Steel kettle 1.7L,Kitchen,Karim,77,690,0.0,430
+SO-2025-01477,2025-10-18,Delta,Hand mixer,Kitchen,Karim,6,760,0.08,480
+SO-2025-01412,2025-10-18,Alexandria,Stand fan 18in,Cooling,Youssef,62,1450,0.02,980
+SO-2025-01129,2025-10-18,Delta,Steel kettle 1.7L,Kitchen,Nour,41,690,0.08,430
+SO-2025-01174,2025-10-19,Cairo,Steel kettle 1.7L,Kitchen,Karim,40,690,0.0,430
+SO-2025-01485,2025-10-19,Alexandria,Steel kettle 1.7L,Kitchen,Salma,57,690,0.0,430
+SO-2025-00234,2025-10-19,Alexandria,Fan heater,Heating,Karim,74,1100,0.0,720
+SO-2025-01209,2025-10-19,Upper Egypt,Fan heater,Heating,Nour,42,1100,0.05,720
+SO-2025-00155,2025-10-19,Cairo,Fan heater,Heating,Mona,50,1100,0.0,720
+SO-2025-00085,2025-10-20,Cairo,Steel kettle 1.7L,Kitchen,Nour,77,690,0.0,430
+SO-2025-00307,2025-10-20,Alexandria,Blender 1000W,Kitchen,Nour,59,1350,0.02,900
+SO-2025-00211,2025-10-20,Cairo,Blender 1000W,Kitchen,Salma,42,1350,0.0,900
+SO-2025-01160,2025-10-20,Cairo,Air cooler 25L,Cooling,Salma,10,4200,0.1,3100
+SO-2025-00050,2025-10-20,Delta,Oil heater,Heating,Karim,32,2300,0.08,1650
+SO-2025-00798,2025-10-21,Delta,Blender 1000W,Kitchen,Salma,76,1350,0.1,900
+SO-2025-00236,2025-10-21,Delta,Steel kettle 1.7L,Kitchen,Karim,27,690,0.0,430
+SO-2025-00209,2025-10-21,Delta,Air cooler 25L,Cooling,Karim,48,4200,0.0,3100
+SO-2025-00394,2025-10-21,Alexandria,Air cooler 25L,Cooling,Nour,37,4200,0.08,3100
+SO-2025-00757,2025-10-21,Cairo,Fan heater,Heating,Karim,47,1100,0.08,720
+SO-2025-00701,2025-10-21,Delta,Blender 1000W,Kitchen,Karim,59,1350,0.05,900
+SO-2025-00512,2025-10-21,Cairo,Fan heater,Heating,Salma,15,1100,0.08,720
+SO-2025-01416,2025-10-22,Cairo,Hand mixer,Kitchen,Nour,58,760,0.05,480
+SO-2025-00500,2025-10-22,Upper Egypt,Steel kettle 1.7L,Kitchen,Youssef,72,690,0.0,430
+SO-2025-01135,2025-10-23,Cairo,Blender 1000W,Kitchen,Nour,35,1350,0.0,900
+SO-2025-00061,2025-10-24,Cairo,Steel kettle 1.7L,Kitchen,Salma,30,690,0.02,430
+SO-2025-00553,2025-10-24,Cairo,Oil heater,Heating,Youssef,58,2300,0.02,1650
+SO-2025-00929,2025-10-24,Cairo,Oil heater,Heating,Karim,31,2300,0.0,1650
+SO-2025-00923,2025-10-24,Cairo,Oil heater,Heating,Youssef,7,2300,0.05,1650
+SO-2025-00326,2025-10-24,Cairo,Blender 1000W,Kitchen,Youssef,53,1350,0.02,900
+SO-2025-00347,2025-10-24,Delta,Oil heater,Heating,Nour,25,2300,0.0,1650
+SO-2025-00399,2025-10-24,Cairo,Steel kettle 1.7L,Kitchen,Youssef,41,690,0.08,430
+SO-2025-00966,2025-10-24,Cairo,Blender 1000W,Kitchen,Nour,63,1350,0.05,900
+SO-2025-01140,2025-10-25,Cairo,Fan heater,Heating,Nour,59,1100,0.05,720
+SO-2025-01074,2025-10-25,Upper Egypt,Desk fan 16in,Cooling,Karim,73,980,0.05,640
+SO-2025-00907,2025-10-25,Upper Egypt,Hand mixer,Kitchen,Omar,24,760,0.02,480
+SO-2025-00765,2025-10-25,Delta,Hand mixer,Kitchen,Karim,28,760,0.08,480
+SO-2025-01434,2025-10-26,Delta,Hand mixer,Kitchen,Omar,66,760,0.05,480
+SO-2025-00138,2025-10-26,Delta,Air cooler 25L,Cooling,Omar,75,4200,0.02,3100
+SO-2025-00216,2025-10-26,Cairo,Fan heater,Heating,Mona,59,1100,0.0,720
+SO-2025-00483,2025-10-26,Upper Egypt,Steel kettle 1.7L,Kitchen,Nour,75,690,0.0,430
+SO-2025-00195,2025-10-26,Cairo,Steel kettle 1.7L,Kitchen,Omar,50,690,0.08,430
+SO-2025-01340,2025-10-26,Cairo,Stand fan 18in,Cooling,Omar,20,1450,0.08,980
+SO-2025-00972,2025-10-27,Delta,Blender 1000W,Kitchen,Youssef,27,1350,0.08,900
+SO-2025-00263,2025-10-27,Cairo,Oil heater,Heating,Salma,76,2300,0.05,1650
+SO-2025-00146,2025-10-27,Alexandria,Oil heater,Heating,Mona,5,2300,0.02,1650
+SO-2025-00252,2025-10-28,Alexandria,Air cooler 25L,Cooling,Omar,12,4200,0.0,3100
+SO-2025-00737,2025-10-28,Cairo,Blender 1000W,Kitchen,Omar,20,1350,0.08,900
+SO-2025-00026,2025-10-28,Alexandria,Stand fan 18in,Cooling,Nour,41,1450,0.05,980
+SO-2025-00824,2025-10-28,Delta,Hand mixer,Kitchen,Omar,40,760,0.08,480
+SO-2025-00285,2025-11-01,Delta,Stand fan 18in,Cooling,Karim,32,1450,0.02,980
+SO-2025-01194,2025-11-01,Alexandria,Hand mixer,Kitchen,Salma,61,760,0.0,480
+SO-2025-00803,2025-11-01,Cairo,Fan heater,Heating,Nour,25,1100,0.08,720
+SO-2025-01018,2025-11-01,Delta,Oil heater,Heating,Karim,36,2300,0.02,1650
+SO-2025-00471,2025-11-01,Cairo,Fan heater,Heating,Youssef,40,1100,0.08,720
+SO-2025-01226,2025-11-02,Alexandria,Blender 1000W,Kitchen,Nour,46,1350,0.0,900
+SO-2025-00998,2025-11-03,Alexandria,Oil heater,Heating,Mona,65,2300,0.02,1650
+SO-2025-00970,2025-11-03,Alexandria,Blender 1000W,Kitchen,Youssef,60,1350,0.02,900
+SO-2025-00602,2025-11-03,Upper Egypt,Fan heater,Heating,Youssef,23,1100,0.0,720
+SO-2025-00084,2025-11-03,Delta,Oil heater,Heating,Nour,64,2300,0.05,1650
+SO-2025-01038,2025-11-03,Delta,Steel kettle 1.7L,Kitchen,Nour,28,690,0.0,430
+SO-2025-00651,2025-11-04,Alexandria,Oil heater,Heating,Karim,39,2300,0.05,1650
+SO-2025-01104,2025-11-04,Cairo,Blender 1000W,Kitchen,Mona,48,1350,0.1,900
+SO-2025-00912,2025-11-04,Delta,Air cooler 25L,Cooling,Mona,36,4200,0.0,3100
+SO-2025-01431,2025-11-04,Delta,Fan heater,Heating,Nour,29,1100,0.02,720
+SO-2025-01085,2025-11-05,Cairo,Hand mixer,Kitchen,Mona,17,760,0.0,480
+SO-2025-01282,2025-11-05,Cairo,Blender 1000W,Kitchen,Karim,43,1350,0.08,900
+SO-2025-00682,2025-11-06,Delta,Oil heater,Heating,Youssef,41,2300,0.08,1650
+SO-2025-00446,2025-11-06,Delta,Fan heater,Heating,Salma,30,1100,0.08,720
+SO-2025-00010,2025-11-06,Delta,Blender 1000W,Kitchen,Youssef,75,1350,0.05,900
+SO-2025-01119,2025-11-09,Upper Egypt,Steel kettle 1.7L,Kitchen,Omar,56,690,0.0,430
+SO-2025-01325,2025-11-10,Cairo,Hand mixer,Kitchen,Mona,55,760,0.0,480
+SO-2025-01044,2025-11-10,Alexandria,Oil heater,Heating,Mona,17,2300,0.08,1650
+SO-2025-00515,2025-11-10,Alexandria,Hand mixer,Kitchen,Salma,10,760,0.0,480
+SO-2025-00460,2025-11-11,Alexandria,Steel kettle 1.7L,Kitchen,Nour,44,690,0.05,430
+SO-2025-00538,2025-11-14,Delta,Stand fan 18in,Cooling,Youssef,34,1450,0.02,980
+SO-2025-00432,2025-11-14,Alexandria,Hand mixer,Kitchen,Youssef,7,760,0.02,480
+SO-2025-00988,2025-11-14,Cairo,Hand mixer,Kitchen,Mona,12,760,0.05,480
+SO-2025-01165,2025-11-14,Upper Egypt,Blender 1000W,Kitchen,Youssef,56,1350,0.05,900
+SO-2025-01076,2025-11-15,Cairo,Blender 1000W,Kitchen,Youssef,72,1350,0.05,900
+SO-2025-00794,2025-11-16,Delta,Hand mixer,Kitchen,Youssef,14,760,0.0,480
+SO-2025-01222,2025-11-16,Cairo,Air cooler 25L,Cooling,Youssef,38,4200,0.0,3100
+SO-2025-00167,2025-11-16,Delta,Fan heater,Heating,Karim,34,1100,0.0,720
+SO-2025-00664,2025-11-16,Alexandria,Blender 1000W,Kitchen,Karim,29,1350,0.05,900
+SO-2025-00312,2025-11-16,Delta,Blender 1000W,Kitchen,Youssef,52,1350,0.0,900
+SO-2025-00712,2025-11-17,Upper Egypt,Blender 1000W,Kitchen,Nour,66,1350,0.0,900
+SO-2025-01118,2025-11-18,Alexandria,Fan heater,Heating,Nour,29,1100,0.0,720
+SO-2025-01343,2025-11-18,Delta,Desk fan 16in,Cooling,Karim,66,980,0.02,640
+SO-2025-00845,2025-11-18,Alexandria,Oil heater,Heating,Mona,15,2300,0.0,1650
+SO-2025-01121,2025-11-20,Upper Egypt,Steel kettle 1.7L,Kitchen,Karim,67,690,0.0,430
+SO-2025-00796,2025-11-20,Delta,Hand mixer,Kitchen,Salma,39,760,0.0,480
+SO-2025-00555,2025-11-20,Upper Egypt,Hand mixer,Kitchen,Omar,77,760,0.0,480
+SO-2025-01324,2025-11-20,Delta,Blender 1000W,Kitchen,Karim,56,1350,0.02,900
+SO-2025-00506,2025-11-20,Cairo,Steel kettle 1.7L,Kitchen,Nour,21,690,0.02,430
+SO-2025-00658,2025-11-21,Delta,Hand mixer,Kitchen,Nour,15,760,0.02,480
+SO-2025-00132,2025-11-21,Alexandria,Steel kettle 1.7L,Kitchen,Youssef,33,690,0.0,430
+SO-2025-00073,2025-11-22,Alexandria,Desk fan 16in,Cooling,Mona,15,980,0.0,640
+SO-2025-00734,2025-11-22,Cairo,Desk fan 16in,Cooling,Salma,6,980,0.0,640
+SO-2025-00030,2025-11-22,Alexandria,Steel kettle 1.7L,Kitchen,Omar,48,690,0.08,430
+SO-2025-00978,2025-11-23,Cairo,Stand fan 18in,Cooling,Youssef,39,1450,0.05,980
+SO-2025-00507,2025-11-23,Delta,Fan heater,Heating,Salma,26,1100,0.1,720
+SO-2025-00334,2025-11-23,Delta,Air cooler 25L,Cooling,Youssef,23,4200,0.08,3100
+SO-2025-01408,2025-11-24,Cairo,Air cooler 25L,Cooling,Youssef,36,4200,0.05,3100
+SO-2025-00759,2025-11-24,Upper Egypt,Blender 1000W,Kitchen,Salma,25,1350,0.05,900
+SO-2025-01312,2025-11-24,Delta,Fan heater,Heating,Youssef,17,1100,0.0,720
+SO-2025-01014,2025-11-24,Delta,Desk fan 16in,Cooling,Omar,59,980,0.0,640
+SO-2025-00145,2025-11-24,Cairo,Hand mixer,Kitchen,Nour,65,760,0.05,480
+SO-2025-00007,2025-11-24,Alexandria,Steel kettle 1.7L,Kitchen,Omar,38,690,0.0,430
+SO-2025-00716,2025-11-25,Delta,Steel kettle 1.7L,Kitchen,Omar,6,690,0.05,430
+SO-2025-01338,2025-11-25,Delta,Blender 1000W,Kitchen,Omar,39,1350,0.08,900
+SO-2025-00519,2025-11-26,Delta,Oil heater,Heating,Mona,55,2300,0.02,1650
+SO-2025-00497,2025-11-27,Cairo,Oil heater,Heating,Omar,37,2300,0.05,1650
+SO-2025-00911,2025-11-27,Alexandria,Desk fan 16in,Cooling,Karim,33,980,0.0,640
+SO-2025-01356,2025-11-28,Alexandria,Blender 1000W,Kitchen,Omar,72,1350,0.0,900
+SO-2025-01027,2025-12-01,Alexandria,Air cooler 25L,Cooling,Karim,30,4200,0.05,3100
+SO-2025-00490,2025-12-01,Alexandria,Stand fan 18in,Cooling,Karim,36,1450,0.05,980
+SO-2025-00867,2025-12-01,Cairo,Blender 1000W,Kitchen,Youssef,78,1350,0.0,900
+SO-2025-00240,2025-12-01,Cairo,Hand mixer,Kitchen,Nour,7,760,0.08,480
+SO-2025-00624,2025-12-02,Delta,Steel kettle 1.7L,Kitchen,Mona,62,690,0.02,430
+SO-2025-01327,2025-12-02,Upper Egypt,Desk fan 16in,Cooling,Youssef,43,980,0.0,640
+SO-2025-00692,2025-12-03,Alexandria,Steel kettle 1.7L,Kitchen,Youssef,36,690,0.0,430
+SO-2025-01206,2025-12-03,Alexandria,Fan heater,Heating,Nour,56,1100,0.02,720
+SO-2025-00614,2025-12-03,Cairo,Steel kettle 1.7L,Kitchen,Salma,59,690,0.08,430
+SO-2025-01189,2025-12-04,Cairo,Hand mixer,Kitchen,Omar,17,760,0.02,480
+SO-2025-00022,2025-12-04,Alexandria,Steel kettle 1.7L,Kitchen,Salma,59,690,0.08,430
+SO-2025-00213,2025-12-04,Cairo,Fan heater,Heating,Nour,53,1100,0.1,720
+SO-2025-00070,2025-12-04,Upper Egypt,Desk fan 16in,Cooling,Nour,73,980,0.0,640
+SO-2025-01406,2025-12-04,Delta,Steel kettle 1.7L,Kitchen,Mona,33,690,0.0,430
+SO-2025-01379,2025-12-04,Cairo,Blender 1000W,Kitchen,Youssef,71,1350,0.05,900
+SO-2025-00926,2025-12-05,Delta,Fan heater,Heating,Youssef,66,1100,0.0,720
+SO-2025-01369,2025-12-05,Alexandria,Fan heater,Heating,Salma,63,1100,0.08,720
+SO-2025-00993,2025-12-05,Alexandria,Air cooler 25L,Cooling,Salma,76,4200,0.0,3100
+SO-2025-00976,2025-12-05,Delta,Fan heater,Heating,Karim,42,1100,0.1,720
+SO-2025-01350,2025-12-05,Cairo,Desk fan 16in,Cooling,Salma,7,980,0.1,640
+SO-2025-00508,2025-12-06,Alexandria,Air cooler 25L,Cooling,Salma,40,4200,0.02,3100
+SO-2025-00375,2025-12-06,Cairo,Fan heater,Heating,Nour,70,1100,0.0,720
+SO-2025-00295,2025-12-06,Upper Egypt,Blender 1000W,Kitchen,Youssef,23,1350,0.05,900
+SO-2025-01235,2025-12-06,Cairo,Hand mixer,Kitchen,Omar,43,760,0.05,480
+SO-2025-00029,2025-12-07,Alexandria,Hand mixer,Kitchen,Youssef,20,760,0.02,480
+SO-2025-00547,2025-12-07,Delta,Blender 1000W,Kitchen,Karim,76,1350,0.0,900
+SO-2025-01021,2025-12-08,Delta,Oil heater,Heating,Omar,23,2300,0.1,1650
+SO-2025-01407,2025-12-08,Alexandria,Stand fan 18in,Cooling,Mona,74,1450,0.02,980
+SO-2025-00536,2025-12-08,Cairo,Steel kettle 1.7L,Kitchen,Nour,32,690,0.0,430
+SO-2025-00560,2025-12-09,Cairo,Hand mixer,Kitchen,Karim,15,760,0.0,480
+SO-2025-00593,2025-12-09,Cairo,Oil heater,Heating,Mona,39,2300,0.05,1650
+SO-2025-00025,2025-12-09,Cairo,Stand fan 18in,Cooling,Nour,60,1450,0.02,980
+SO-2025-00075,2025-12-09,Cairo,Fan heater,Heating,Youssef,23,1100,0.02,720
+SO-2025-01143,2025-12-10,Alexandria,Blender 1000W,Kitchen,Mona,23,1350,0.05,900
+SO-2025-00463,2025-12-10,Alexandria,Air cooler 25L,Cooling,Nour,74,4200,0.02,3100
+SO-2025-00760,2025-12-10,Delta,Steel kettle 1.7L,Kitchen,Nour,43,690,0.0,430
+SO-2025-01199,2025-12-11,Delta,Hand mixer,Kitchen,Mona,27,760,0.02,480
+SO-2025-00422,2025-12-11,Upper Egypt,Fan heater,Heating,Omar,43,1100,0.02,720
+SO-2025-00556,2025-12-11,Cairo,Hand mixer,Kitchen,Karim,45,760,0.02,480
+SO-2025-01265,2025-12-12,Alexandria,Blender 1000W,Kitchen,Karim,69,1350,0.1,900
+SO-2025-00232,2025-12-12,Alexandria,Blender 1000W,Kitchen,Mona,36,1350,0.0,900
+SO-2025-01413,2025-12-12,Upper Egypt,Hand mixer,Kitchen,Salma,62,760,0.02,480
+SO-2025-01479,2025-12-12,Upper Egypt,Desk fan 16in,Cooling,Nour,39,980,0.0,640
+SO-2025-00371,2025-12-13,Alexandria,Oil heater,Heating,Salma,66,2300,0.02,1650
+SO-2025-00881,2025-12-14,Cairo,Steel kettle 1.7L,Kitchen,Karim,57,690,0.0,430
+SO-2025-00175,2025-12-14,Upper Egypt,Fan heater,Heating,Salma,55,1100,0.02,720
+SO-2025-00728,2025-12-14,Delta,Fan heater,Heating,Youssef,7,1100,0.02,720
+SO-2025-01055,2025-12-14,Delta,Fan heater,Heating,Karim,44,1100,0.05,720
+SO-2025-00228,2025-12-15,Alexandria,Steel kettle 1.7L,Kitchen,Salma,62,690,0.08,430
+SO-2025-01043,2025-12-15,Alexandria,Oil heater,Heating,Mona,49,2300,0.02,1650
+SO-2025-01241,2025-12-16,Cairo,Stand fan 18in,Cooling,Salma,65,1450,0.02,980
+SO-2025-00493,2025-12-17,Delta,Blender 1000W,Kitchen,Omar,46,1350,0.08,900
+SO-2025-00150,2025-12-17,Cairo,Blender 1000W,Kitchen,Omar,44,1350,0.05,900
+SO-2025-01465,2025-12-17,Upper Egypt,Fan heater,Heating,Nour,79,1100,0.0,720
+SO-2025-00695,2025-12-17,Delta,Oil heater,Heating,Salma,62,2300,0.05,1650
+SO-2025-00640,2025-12-17,Alexandria,Hand mixer,Kitchen,Salma,16,760,0.02,480
+SO-2025-01287,2025-12-18,Upper Egypt,Oil heater,Heating,Youssef,47,2300,0.05,1650
+SO-2025-01116,2025-12-18,Alexandria,Hand mixer,Kitchen,Youssef,72,760,0.08,480
+SO-2025-00543,2025-12-18,Cairo,Fan heater,Heating,Salma,29,1100,0.1,720
+SO-2025-00648,2025-12-20,Upper Egypt,Blender 1000W,Kitchen,Karim,27,1350,0.02,900
+SO-2025-01178,2025-12-20,Delta,Blender 1000W,Kitchen,Mona,57,1350,0.0,900
+SO-2025-01399,2025-12-20,Alexandria,Oil heater,Heating,Karim,34,2300,0.1,1650
+SO-2025-01448,2025-12-21,Delta,Oil heater,Heating,Nour,32,2300,0.05,1650
+SO-2025-01455,2025-12-22,Cairo,Blender 1000W,Kitchen,Mona,78,1350,0.05,900
+SO-2025-01354,2025-12-22,Cairo,Hand mixer,Kitchen,Omar,66,760,0.05,480
+SO-2025-00265,2025-12-23,Cairo,Air cooler 25L,Cooling,Youssef,64,4200,0.0,3100
+SO-2025-01428,2025-12-23,Cairo,Oil heater,Heating,Nour,20,2300,0.05,1650
+SO-2025-00279,2025-12-23,Delta,Steel kettle 1.7L,Kitchen,Nour,23,690,0.08,430
+SO-2025-00577,2025-12-23,Alexandria,Steel kettle 1.7L,Kitchen,Youssef,77,690,0.05,430
+SO-2025-01370,2025-12-24,Cairo,Air cooler 25L,Cooling,Nour,13,4200,0.02,3100
+SO-2025-00597,2025-12-24,Delta,Air cooler 25L,Cooling,Salma,5,4200,0.08,3100
+SO-2025-00465,2025-12-24,Cairo,Air cooler 25L,Cooling,Youssef,43,4200,0.08,3100
+SO-2025-00511,2025-12-24,Alexandria,Hand mixer,Kitchen,Karim,56,760,0.1,480
+SO-2025-01306,2025-12-25,Alexandria,Fan heater,Heating,Mona,18,1100,0.0,720
+SO-2025-01426,2025-12-25,Alexandria,Desk fan 16in,Cooling,Nour,9,980,0.05,640
+SO-2025-00935,2025-12-26,Delta,Hand mixer,Kitchen,Mona,62,760,0.0,480
+SO-2025-00171,2025-12-26,Cairo,Stand fan 18in,Cooling,Omar,31,1450,0.05,980
+SO-2025-01011,2025-12-26,Upper Egypt,Hand mixer,Kitchen,Omar,14,760,0.08,480
+SO-2025-01361,2025-12-27,Upper Egypt,Oil heater,Heating,Omar,63,2300,0.02,1650
+SO-2025-01313,2025-12-27,Delta,Blender 1000W,Kitchen,Nour,48,1350,0.0,900
+SO-2025-01489,2025-12-28,Cairo,Desk fan 16in,Cooling,Mona,5,980,0.1,640
+SO-2025-00945,2025-12-28,Cairo,Blender 1000W,Kitchen,Omar,21,1350,0.05,900
+SO-2025-00554,2025-12-28,Cairo,Hand mixer,Kitchen,Youssef,59,760,0.0,480

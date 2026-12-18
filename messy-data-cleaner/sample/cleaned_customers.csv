@@ -1,0 +1,13 @@
+customer_id,customer_name,signup_date,region,total_revenue,status
+1001,Mona Adel,2025-01-05,Cairo,1200.5,Active
+1002,Karim Hassan,2025-01-06,Cairo,1250.0,Active
+1003,Salma Nabil,2025-01-13,Cairo,-300.0,Active
+1004,Omar Saad,2025-01-15,Alexandria,,Inactive
+1005,Nour Fathy,2025-01-18,Alexandria,1250.5,Active
+1006,Youssef Amr,2025-01-20,Delta,,Inactive
+1007,Mona Adel,2025-01-05,Cairo,1200.5,Active
+1008,Laila Samir,2025-01-22,Delta,2100.0,Active
+1009,Hany Wael,2025-01-25,Upper Egypt,950.0,Active
+1010,Dina Tarek,,Upper Egypt,780.0,Inactive
+1011,Ali Magdy,2025-01-28,Cairo,,Active
+1012,Rana Yehia,2025-01-30,Cairo,,Active
