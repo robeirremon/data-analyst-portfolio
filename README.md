@@ -25,4 +25,4 @@ cd ../messy-data-cleaner && pip install pandas openpyxl pytest && pytest -q
 ```
 
 ## Contact
-Open to small data-analysis, Excel and Power BI jobs. Message me on Upwork (profile link to be added).
+Open to small data-analysis, Excel and Power BI jobs. Message me on Upwork: https://www.upwork.com/freelancers/~018309d04ff9305c87
